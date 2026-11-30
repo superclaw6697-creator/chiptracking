@@ -1,7 +1,7 @@
 {
   "stockId": "1519",
   "startDate": "2026-04-29",
-  "endDate": "2026-11-27",
+  "endDate": "2026-11-30",
   "prices": [
     {
       "date": "2026-04-29",
@@ -1162,6 +1162,14 @@
       "low": 470.5,
       "close": 484,
       "volume": 1954223
+    },
+    {
+      "date": "2026-11-30",
+      "open": 508,
+      "high": 532,
+      "low": 503,
+      "close": 532,
+      "volume": 2461327
     }
   ],
   "chips": [
@@ -11691,6 +11699,98 @@
           "sell": 24,
           "sell_avg": 482.06,
           "net": -23
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "foreign_buy": 1027,
+      "foreign_buy_avg": 525.57,
+      "foreign_sell": 1005,
+      "foreign_sell_avg": 528.71,
+      "foreign_net": 23,
+      "top_foreign": [
+        {
+          "name": "瑞銀",
+          "buy": 343,
+          "buy_avg": 522.23,
+          "sell": 183,
+          "sell_avg": 529.98,
+          "net": 160
+        },
+        {
+          "name": "美商高盛",
+          "buy": 151,
+          "buy_avg": 526.11,
+          "sell": 54,
+          "sell_avg": 525.56,
+          "net": 97
+        },
+        {
+          "name": "港麥格理",
+          "buy": 40,
+          "buy_avg": 531,
+          "sell": 13,
+          "sell_avg": 532,
+          "net": 27
+        },
+        {
+          "name": "花旗環球",
+          "buy": 39,
+          "buy_avg": 529.85,
+          "sell": 14,
+          "sell_avg": 531,
+          "net": 25
+        },
+        {
+          "name": "美林",
+          "buy": 35,
+          "buy_avg": 520.89,
+          "sell": 11,
+          "sell_avg": 515,
+          "net": 24
+        },
+        {
+          "name": "港商野村",
+          "buy": 56,
+          "buy_avg": 526.63,
+          "sell": 37,
+          "sell_avg": 526.95,
+          "net": 19
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "台灣摩根",
+          "buy": 144,
+          "buy_avg": 526.44,
+          "sell": 432,
+          "sell_avg": 528.38,
+          "net": -288
+        },
+        {
+          "name": "摩根大通",
+          "buy": 220,
+          "buy_avg": 528.58,
+          "sell": 254,
+          "sell_avg": 529.47,
+          "net": -34
+        },
+        {
+          "name": "上海匯豐",
+          "buy": 0,
+          "buy_avg": 0,
+          "sell": 6,
+          "sell_avg": 532,
+          "net": -6
+        },
+        {
+          "name": "群益高盛",
+          "buy": 0,
+          "buy_avg": 522,
+          "sell": 1,
+          "sell_avg": 531,
+          "net": -1
         }
       ]
     }
