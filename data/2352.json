@@ -1,7 +1,7 @@
 {
   "stockId": "2352",
   "startDate": "2026-05-21",
-  "endDate": "2026-12-01",
+  "endDate": "2026-12-02",
   "prices": [
     {
       "date": "2026-05-21",
@@ -1058,6 +1058,14 @@
       "low": 25.4,
       "close": 25.9,
       "volume": 4111389
+    },
+    {
+      "date": "2026-12-02",
+      "open": 26.3,
+      "high": 26.6,
+      "low": 25.05,
+      "close": 25.3,
+      "volume": 3718207
     }
   ],
   "chips": [
@@ -10521,6 +10529,74 @@
           "sell": 332,
           "sell_avg": 25.79,
           "net": -152
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "foreign_buy": 1119,
+      "foreign_buy_avg": 25.51,
+      "foreign_sell": 927,
+      "foreign_sell_avg": 25.72,
+      "foreign_net": 192,
+      "top_foreign": [
+        {
+          "name": "台灣摩根",
+          "buy": 295,
+          "buy_avg": 25.4,
+          "sell": 63,
+          "sell_avg": 25.88,
+          "net": 232
+        },
+        {
+          "name": "摩根大通",
+          "buy": 217,
+          "buy_avg": 25.63,
+          "sell": 50,
+          "sell_avg": 25.64,
+          "net": 167
+        },
+        {
+          "name": "瑞銀",
+          "buy": 355,
+          "buy_avg": 25.59,
+          "sell": 270,
+          "sell_avg": 25.71,
+          "net": 85
+        },
+        {
+          "name": "群益高盛",
+          "buy": 1,
+          "buy_avg": 25.45,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 1
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "美林",
+          "buy": 7,
+          "buy_avg": 25.6,
+          "sell": 163,
+          "sell_avg": 25.94,
+          "net": -156
+        },
+        {
+          "name": "港商野村",
+          "buy": 24,
+          "buy_avg": 25.2,
+          "sell": 129,
+          "sell_avg": 25.51,
+          "net": -105
+        },
+        {
+          "name": "美商高盛",
+          "buy": 220,
+          "buy_avg": 25.44,
+          "sell": 252,
+          "sell_avg": 25.68,
+          "net": -32
         }
       ]
     }
