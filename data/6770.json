@@ -1,7 +1,7 @@
 {
   "stockId": "6770",
   "startDate": "2026-04-14",
-  "endDate": "2026-12-04",
+  "endDate": "2026-12-07",
   "prices": [
     {
       "date": "2026-04-14",
@@ -1290,6 +1290,14 @@
       "low": 52.5,
       "close": 52.9,
       "volume": 62686788
+    },
+    {
+      "date": "2026-12-07",
+      "open": 50.6,
+      "high": 51.2,
+      "low": 48.5,
+      "close": 49.55,
+      "volume": 50903601
     }
   ],
   "chips": [
@@ -14405,6 +14413,82 @@
           "sell": 219,
           "sell_avg": 53.35,
           "net": -146
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "foreign_buy": 6749,
+      "foreign_buy_avg": 49.79,
+      "foreign_sell": 9759,
+      "foreign_sell_avg": 49.48,
+      "foreign_net": -3010,
+      "top_foreign": [
+        {
+          "name": "花旗環球",
+          "buy": 167,
+          "buy_avg": 49.51,
+          "sell": 33,
+          "sell_avg": 49.13,
+          "net": 134
+        },
+        {
+          "name": "群益高盛",
+          "buy": 40,
+          "buy_avg": 49.77,
+          "sell": 39,
+          "sell_avg": 49.63,
+          "net": 1
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "台灣摩根",
+          "buy": 1203,
+          "buy_avg": 49.93,
+          "sell": 3387,
+          "sell_avg": 49.52,
+          "net": -2184
+        },
+        {
+          "name": "美商高盛",
+          "buy": 1503,
+          "buy_avg": 49.85,
+          "sell": 1882,
+          "sell_avg": 49.39,
+          "net": -379
+        },
+        {
+          "name": "摩根大通",
+          "buy": 1397,
+          "buy_avg": 49.64,
+          "sell": 1702,
+          "sell_avg": 49.49,
+          "net": -305
+        },
+        {
+          "name": "瑞銀",
+          "buy": 1876,
+          "buy_avg": 49.76,
+          "sell": 2019,
+          "sell_avg": 49.39,
+          "net": -143
+        },
+        {
+          "name": "美林",
+          "buy": 524,
+          "buy_avg": 49.88,
+          "sell": 594,
+          "sell_avg": 49.91,
+          "net": -70
+        },
+        {
+          "name": "上海匯豐",
+          "buy": 0,
+          "buy_avg": 0,
+          "sell": 64,
+          "sell_avg": 49.58,
+          "net": -64
         }
       ]
     }
