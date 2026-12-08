@@ -1,0 +1,6001 @@
+{
+  "date": "2026-12-08",
+  "scanRange": "2026-11-25 ～ 2026-12-08",
+  "generatedAt": "2026-12-08T10:00:57.692Z",
+  "institutional": [
+    {
+      "id": "5876",
+      "name": "上海商銀",
+      "streak": 10,
+      "totalNet": 41862,
+      "recentNets": [
+        3453,
+        4067,
+        15577,
+        8574,
+        3227,
+        3319,
+        2150,
+        1196,
+        124,
+        175
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2412",
+      "name": "中華電",
+      "streak": 6,
+      "totalNet": 38262,
+      "recentNets": [
+        2393,
+        10174,
+        4307,
+        9900,
+        3229,
+        8259
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3045",
+      "name": "台灣大",
+      "streak": 7,
+      "totalNet": 25064,
+      "recentNets": [
+        3256,
+        2629,
+        2797,
+        7328,
+        6552,
+        806,
+        1696
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00896",
+      "name": "中信綠能及電動車",
+      "streak": 5,
+      "totalNet": 24730,
+      "recentNets": [
+        15092,
+        7102,
+        925,
+        575,
+        1036
+      ],
+      "brokers": []
+    },
+    {
+      "id": "9933",
+      "name": "中鼎",
+      "streak": 10,
+      "totalNet": 22255,
+      "recentNets": [
+        3093,
+        1147,
+        434,
+        5178,
+        1418,
+        447,
+        5067,
+        1523,
+        639,
+        3309
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3231",
+      "name": "緯創",
+      "streak": 8,
+      "totalNet": 16082,
+      "recentNets": [
+        435,
+        3185,
+        6538,
+        337,
+        2532,
+        1504,
+        1498,
+        53
+      ],
+      "brokers": []
+    },
+    {
+      "id": "0052",
+      "name": "富邦科技",
+      "streak": 5,
+      "totalNet": 13512,
+      "recentNets": [
+        1670,
+        1752,
+        693,
+        3391,
+        6006
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5347",
+      "name": "世界",
+      "streak": 5,
+      "totalNet": 11900,
+      "recentNets": [
+        3361,
+        5677,
+        1750,
+        346,
+        766
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1808",
+      "name": "潤隆",
+      "streak": 10,
+      "totalNet": 11852,
+      "recentNets": [
+        114,
+        426,
+        209,
+        1833,
+        2122,
+        2756,
+        2391,
+        237,
+        209,
+        1555
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3034",
+      "name": "聯詠",
+      "streak": 10,
+      "totalNet": 9060,
+      "recentNets": [
+        673,
+        1388,
+        706,
+        1337,
+        2158,
+        1509,
+        460,
+        442,
+        168,
+        219
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6147",
+      "name": "頎邦",
+      "streak": 4,
+      "totalNet": 8541,
+      "recentNets": [
+        3400,
+        2138,
+        251,
+        2752
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00941",
+      "name": "中信上游半導體",
+      "streak": 6,
+      "totalNet": 8253,
+      "recentNets": [
+        104,
+        2847,
+        2256,
+        1594,
+        240,
+        1212
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2609",
+      "name": "陽明",
+      "streak": 4,
+      "totalNet": 7853,
+      "recentNets": [
+        2732,
+        1168,
+        1625,
+        2328
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1477",
+      "name": "聚陽",
+      "streak": 10,
+      "totalNet": 7780,
+      "recentNets": [
+        184,
+        1540,
+        1045,
+        1116,
+        532,
+        1080,
+        2055,
+        75,
+        23,
+        130
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3189",
+      "name": "景碩",
+      "streak": 4,
+      "totalNet": 7492,
+      "recentNets": [
+        3900,
+        1983,
+        276,
+        1333
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2368",
+      "name": "金像電",
+      "streak": 5,
+      "totalNet": 7221,
+      "recentNets": [
+        856,
+        1367,
+        1584,
+        2287,
+        1127
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8046",
+      "name": "南電",
+      "streak": 5,
+      "totalNet": 6828,
+      "recentNets": [
+        1490,
+        3103,
+        152,
+        526,
+        1557
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6199",
+      "name": "天品",
+      "streak": 7,
+      "totalNet": 6325,
+      "recentNets": [
+        395,
+        454,
+        461,
+        475,
+        561,
+        1642,
+        2337
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1229",
+      "name": "聯華",
+      "streak": 5,
+      "totalNet": 4760,
+      "recentNets": [
+        335,
+        342,
+        1268,
+        1495,
+        1320
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6245",
+      "name": "立端",
+      "streak": 7,
+      "totalNet": 4413,
+      "recentNets": [
+        3,
+        345,
+        26,
+        296,
+        81,
+        1036,
+        2626
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2254",
+      "name": "巨鎧精密-創",
+      "streak": 9,
+      "totalNet": 4046,
+      "recentNets": [
+        215,
+        221,
+        146,
+        296,
+        398,
+        49,
+        527,
+        265,
+        1929
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3702",
+      "name": "大聯大",
+      "streak": 3,
+      "totalNet": 3954,
+      "recentNets": [
+        1035,
+        1446,
+        1473
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2548",
+      "name": "華固",
+      "streak": 10,
+      "totalNet": 3827,
+      "recentNets": [
+        81,
+        415,
+        110,
+        409,
+        198,
+        335,
+        554,
+        619,
+        428,
+        678
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00964",
+      "name": "中信亞太高股息",
+      "streak": 5,
+      "totalNet": 3820,
+      "recentNets": [
+        171,
+        504,
+        929,
+        1496,
+        720
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00892",
+      "name": "富邦台灣半導體",
+      "streak": 4,
+      "totalNet": 3542,
+      "recentNets": [
+        1037,
+        414,
+        450,
+        1641
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2634",
+      "name": "漢翔",
+      "streak": 5,
+      "totalNet": 3520,
+      "recentNets": [
+        30,
+        1475,
+        788,
+        278,
+        949
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00898",
+      "name": "國泰基因免疫革命",
+      "streak": 10,
+      "totalNet": 3244,
+      "recentNets": [
+        457,
+        8,
+        326,
+        218,
+        422,
+        271,
+        916,
+        221,
+        279,
+        126
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00882",
+      "name": "中信中國高股息",
+      "streak": 4,
+      "totalNet": 2994,
+      "recentNets": [
+        506,
+        42,
+        988,
+        1458
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2501",
+      "name": "國建",
+      "streak": 4,
+      "totalNet": 2791,
+      "recentNets": [
+        523,
+        888,
+        143,
+        1237
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1476",
+      "name": "儒鴻",
+      "streak": 3,
+      "totalNet": 2766,
+      "recentNets": [
+        1285,
+        217,
+        1264
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3036",
+      "name": "文曄",
+      "streak": 4,
+      "totalNet": 2565,
+      "recentNets": [
+        435,
+        900,
+        868,
+        362
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1717",
+      "name": "長興",
+      "streak": 4,
+      "totalNet": 2414,
+      "recentNets": [
+        1436,
+        109,
+        125,
+        744
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2332",
+      "name": "友訊",
+      "streak": 3,
+      "totalNet": 2319,
+      "recentNets": [
+        397,
+        768,
+        1154
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3260",
+      "name": "威剛",
+      "streak": 4,
+      "totalNet": 2296,
+      "recentNets": [
+        801,
+        666,
+        333,
+        496
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6278",
+      "name": "台表科",
+      "streak": 3,
+      "totalNet": 2157,
+      "recentNets": [
+        365,
+        1488,
+        304
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00757",
+      "name": "統一FANG+",
+      "streak": 6,
+      "totalNet": 1979,
+      "recentNets": [
+        14,
+        741,
+        534,
+        614,
+        37,
+        39
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8050",
+      "name": "廣積",
+      "streak": 6,
+      "totalNet": 1951,
+      "recentNets": [
+        182,
+        102,
+        319,
+        481,
+        47,
+        820
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2105",
+      "name": "正新",
+      "streak": 3,
+      "totalNet": 1909,
+      "recentNets": [
+        414,
+        688,
+        807
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2903",
+      "name": "遠百",
+      "streak": 4,
+      "totalNet": 1610,
+      "recentNets": [
+        369,
+        549,
+        468,
+        224
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8926",
+      "name": "台汽電",
+      "streak": 4,
+      "totalNet": 1470,
+      "recentNets": [
+        267,
+        497,
+        459,
+        247
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6146",
+      "name": "耕興",
+      "streak": 10,
+      "totalNet": 1434,
+      "recentNets": [
+        105,
+        111,
+        95,
+        204,
+        381,
+        198,
+        67,
+        127,
+        105,
+        41
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2405",
+      "name": "輔信",
+      "streak": 9,
+      "totalNet": 1391,
+      "recentNets": [
+        96,
+        100,
+        76,
+        178,
+        70,
+        276,
+        231,
+        4,
+        360
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3227",
+      "name": "原相",
+      "streak": 7,
+      "totalNet": 1355,
+      "recentNets": [
+        173,
+        212,
+        275,
+        226,
+        133,
+        71,
+        265
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2014",
+      "name": "中鴻",
+      "streak": 4,
+      "totalNet": 1298,
+      "recentNets": [
+        531,
+        13,
+        3,
+        751
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2385",
+      "name": "群光",
+      "streak": 4,
+      "totalNet": 1198,
+      "recentNets": [
+        180,
+        101,
+        449,
+        468
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2351",
+      "name": "順德",
+      "streak": 5,
+      "totalNet": 1158,
+      "recentNets": [
+        198,
+        481,
+        203,
+        184,
+        92
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2851",
+      "name": "中再保",
+      "streak": 4,
+      "totalNet": 1094,
+      "recentNets": [
+        108,
+        312,
+        604,
+        70
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4123",
+      "name": "晟德",
+      "streak": 4,
+      "totalNet": 1091,
+      "recentNets": [
+        351,
+        228,
+        115,
+        397
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8422",
+      "name": "可寧衛*",
+      "streak": 4,
+      "totalNet": 1069,
+      "recentNets": [
+        363,
+        83,
+        146,
+        477
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2360",
+      "name": "致茂",
+      "streak": 6,
+      "totalNet": 1009,
+      "recentNets": [
+        60,
+        310,
+        4,
+        114,
+        141,
+        380
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2540",
+      "name": "愛山林",
+      "streak": 5,
+      "totalNet": 907,
+      "recentNets": [
+        230,
+        85,
+        204,
+        211,
+        177
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3532",
+      "name": "台勝科",
+      "streak": 3,
+      "totalNet": 897,
+      "recentNets": [
+        335,
+        103,
+        459
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4956",
+      "name": "光鋐",
+      "streak": 7,
+      "totalNet": 889,
+      "recentNets": [
+        181,
+        397,
+        8,
+        94,
+        108,
+        15,
+        86
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5904",
+      "name": "寶雅*",
+      "streak": 4,
+      "totalNet": 884,
+      "recentNets": [
+        220,
+        14,
+        220,
+        430
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3357",
+      "name": "臺慶科",
+      "streak": 8,
+      "totalNet": 822,
+      "recentNets": [
+        87,
+        193,
+        279,
+        4,
+        68,
+        15,
+        43,
+        133
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00946",
+      "name": "群益科技高息成長",
+      "streak": 4,
+      "totalNet": 820,
+      "recentNets": [
+        101,
+        170,
+        47,
+        502
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00636",
+      "name": "國泰中國A50",
+      "streak": 4,
+      "totalNet": 800,
+      "recentNets": [
+        154,
+        174,
+        277,
+        195
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3703",
+      "name": "欣陸",
+      "streak": 5,
+      "totalNet": 764,
+      "recentNets": [
+        52,
+        31,
+        214,
+        183,
+        284
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6221",
+      "name": "晉泰",
+      "streak": 3,
+      "totalNet": 727,
+      "recentNets": [
+        434,
+        223,
+        70
+      ],
+      "brokers": []
+    },
+    {
+      "id": "9911",
+      "name": "櫻花",
+      "streak": 5,
+      "totalNet": 722,
+      "recentNets": [
+        162,
+        14,
+        147,
+        54,
+        345
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1316",
+      "name": "上曜",
+      "streak": 5,
+      "totalNet": 708,
+      "recentNets": [
+        243,
+        153,
+        63,
+        80,
+        169
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2597",
+      "name": "潤弘",
+      "streak": 3,
+      "totalNet": 681,
+      "recentNets": [
+        269,
+        163,
+        249
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2208",
+      "name": "台船",
+      "streak": 4,
+      "totalNet": 679,
+      "recentNets": [
+        195,
+        124,
+        157,
+        203
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2485",
+      "name": "兆赫",
+      "streak": 3,
+      "totalNet": 676,
+      "recentNets": [
+        320,
+        315,
+        41
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4906",
+      "name": "正文",
+      "streak": 3,
+      "totalNet": 652,
+      "recentNets": [
+        67,
+        259,
+        326
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6168",
+      "name": "宏齊",
+      "streak": 4,
+      "totalNet": 607,
+      "recentNets": [
+        10,
+        284,
+        191,
+        122
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00955",
+      "name": "中信日本商社",
+      "streak": 4,
+      "totalNet": 594,
+      "recentNets": [
+        146,
+        233,
+        16,
+        199
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5388",
+      "name": "中磊",
+      "streak": 4,
+      "totalNet": 583,
+      "recentNets": [
+        227,
+        151,
+        79,
+        126
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1522",
+      "name": "堤維西",
+      "streak": 5,
+      "totalNet": 553,
+      "recentNets": [
+        74,
+        137,
+        85,
+        52,
+        205
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2404",
+      "name": "漢唐",
+      "streak": 4,
+      "totalNet": 501,
+      "recentNets": [
+        248,
+        135,
+        44,
+        74
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4746",
+      "name": "台耀",
+      "streak": 4,
+      "totalNet": 498,
+      "recentNets": [
+        102,
+        86,
+        155,
+        155
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3294",
+      "name": "英濟",
+      "streak": 7,
+      "totalNet": 495,
+      "recentNets": [
+        168,
+        48,
+        41,
+        73,
+        33,
+        35,
+        97
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5302",
+      "name": "太欣",
+      "streak": 10,
+      "totalNet": 435,
+      "recentNets": [
+        4,
+        93,
+        7,
+        64,
+        32,
+        13,
+        38,
+        9,
+        4,
+        171
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1210",
+      "name": "大成",
+      "streak": 3,
+      "totalNet": 435,
+      "recentNets": [
+        68,
+        248,
+        119
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00752",
+      "name": "中信中國50",
+      "streak": 3,
+      "totalNet": 432,
+      "recentNets": [
+        321,
+        27,
+        84
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1232",
+      "name": "大統益",
+      "streak": 6,
+      "totalNet": 426,
+      "recentNets": [
+        11,
+        56,
+        77,
+        75,
+        115,
+        92
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3577",
+      "name": "泓格",
+      "streak": 8,
+      "totalNet": 422,
+      "recentNets": [
+        27,
+        41,
+        66,
+        27,
+        78,
+        70,
+        31,
+        82
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4961",
+      "name": "天鈺",
+      "streak": 3,
+      "totalNet": 420,
+      "recentNets": [
+        169,
+        45,
+        206
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6414",
+      "name": "樺漢",
+      "streak": 4,
+      "totalNet": 409,
+      "recentNets": [
+        198,
+        48,
+        64,
+        99
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4571",
+      "name": "鈞興-KY",
+      "streak": 7,
+      "totalNet": 407,
+      "recentNets": [
+        105,
+        103,
+        62,
+        24,
+        61,
+        14,
+        38
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2530",
+      "name": "華建",
+      "streak": 5,
+      "totalNet": 404,
+      "recentNets": [
+        127,
+        167,
+        28,
+        23,
+        59
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3594",
+      "name": "磐儀",
+      "streak": 7,
+      "totalNet": 400,
+      "recentNets": [
+        64,
+        92,
+        24,
+        38,
+        10,
+        21,
+        151
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2607",
+      "name": "榮運",
+      "streak": 6,
+      "totalNet": 400,
+      "recentNets": [
+        16,
+        37,
+        185,
+        76,
+        70,
+        16
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1532",
+      "name": "勤美",
+      "streak": 4,
+      "totalNet": 400,
+      "recentNets": [
+        58,
+        102,
+        45,
+        195
+      ],
+      "brokers": []
+    },
+    {
+      "id": "9921",
+      "name": "巨大",
+      "streak": 4,
+      "totalNet": 399,
+      "recentNets": [
+        106,
+        113,
+        163,
+        17
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2528",
+      "name": "皇普",
+      "streak": 4,
+      "totalNet": 397,
+      "recentNets": [
+        115,
+        22,
+        62,
+        198
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2908",
+      "name": "特力",
+      "streak": 5,
+      "totalNet": 382,
+      "recentNets": [
+        108,
+        16,
+        59,
+        78,
+        121
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3056",
+      "name": "富華新",
+      "streak": 4,
+      "totalNet": 377,
+      "recentNets": [
+        131,
+        51,
+        25,
+        170
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2913",
+      "name": "農林",
+      "streak": 4,
+      "totalNet": 366,
+      "recentNets": [
+        124,
+        138,
+        14,
+        90
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3441",
+      "name": "聯一光",
+      "streak": 3,
+      "totalNet": 366,
+      "recentNets": [
+        282,
+        80,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8436",
+      "name": "大江",
+      "streak": 4,
+      "totalNet": 357,
+      "recentNets": [
+        104,
+        68,
+        99,
+        86
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6469",
+      "name": "大樹",
+      "streak": 4,
+      "totalNet": 353,
+      "recentNets": [
+        56,
+        106,
+        130,
+        61
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6579",
+      "name": "研揚",
+      "streak": 6,
+      "totalNet": 327,
+      "recentNets": [
+        15,
+        55,
+        44,
+        30,
+        40,
+        143
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3236",
+      "name": "千如",
+      "streak": 3,
+      "totalNet": 322,
+      "recentNets": [
+        96,
+        179,
+        47
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6922",
+      "name": "宸曜",
+      "streak": 6,
+      "totalNet": 318,
+      "recentNets": [
+        58,
+        59,
+        79,
+        53,
+        40,
+        29
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1519",
+      "name": "華城",
+      "streak": 3,
+      "totalNet": 318,
+      "recentNets": [
+        85,
+        62,
+        171
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5284",
+      "name": "jpp-KY",
+      "streak": 4,
+      "totalNet": 305,
+      "recentNets": [
+        188,
+        50,
+        39,
+        28
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8011",
+      "name": "台通",
+      "streak": 9,
+      "totalNet": 303,
+      "recentNets": [
+        1,
+        4,
+        75,
+        30,
+        32,
+        59,
+        28,
+        36,
+        38
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2010",
+      "name": "春源",
+      "streak": 4,
+      "totalNet": 300,
+      "recentNets": [
+        62,
+        104,
+        21,
+        113
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1231",
+      "name": "聯華食",
+      "streak": 5,
+      "totalNet": 286,
+      "recentNets": [
+        40,
+        42,
+        106,
+        91,
+        7
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3024",
+      "name": "憶聲",
+      "streak": 5,
+      "totalNet": 285,
+      "recentNets": [
+        7,
+        73,
+        15,
+        32,
+        158
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2536",
+      "name": "宏普",
+      "streak": 5,
+      "totalNet": 282,
+      "recentNets": [
+        2,
+        26,
+        153,
+        23,
+        78
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3057",
+      "name": "喬鼎",
+      "streak": 7,
+      "totalNet": 265,
+      "recentNets": [
+        16,
+        108,
+        24,
+        45,
+        39,
+        18,
+        15
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3138",
+      "name": "耀登",
+      "streak": 6,
+      "totalNet": 258,
+      "recentNets": [
+        69,
+        66,
+        3,
+        99,
+        11,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3346",
+      "name": "麗清",
+      "streak": 6,
+      "totalNet": 253,
+      "recentNets": [
+        9,
+        19,
+        102,
+        9,
+        44,
+        70
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2020",
+      "name": "美亞",
+      "streak": 4,
+      "totalNet": 250,
+      "recentNets": [
+        69,
+        71,
+        17,
+        93
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1310",
+      "name": "台苯",
+      "streak": 4,
+      "totalNet": 244,
+      "recentNets": [
+        99,
+        8,
+        16,
+        121
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1524",
+      "name": "耿鼎",
+      "streak": 3,
+      "totalNet": 243,
+      "recentNets": [
+        66,
+        84,
+        93
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3712",
+      "name": "永崴投控",
+      "streak": 4,
+      "totalNet": 237,
+      "recentNets": [
+        58,
+        13,
+        50,
+        116
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3558",
+      "name": "神準",
+      "streak": 4,
+      "totalNet": 233,
+      "recentNets": [
+        48,
+        6,
+        145,
+        34
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1336",
+      "name": "台翰",
+      "streak": 5,
+      "totalNet": 231,
+      "recentNets": [
+        84,
+        31,
+        19,
+        87,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8462",
+      "name": "柏文",
+      "streak": 5,
+      "totalNet": 231,
+      "recentNets": [
+        85,
+        16,
+        22,
+        80,
+        28
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3630",
+      "name": "新鉅科",
+      "streak": 5,
+      "totalNet": 229,
+      "recentNets": [
+        7,
+        45,
+        114,
+        20,
+        43
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2516",
+      "name": "新建",
+      "streak": 3,
+      "totalNet": 223,
+      "recentNets": [
+        49,
+        54,
+        120
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6510",
+      "name": "精測",
+      "streak": 3,
+      "totalNet": 223,
+      "recentNets": [
+        3,
+        145,
+        75
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4549",
+      "name": "桓達",
+      "streak": 9,
+      "totalNet": 218,
+      "recentNets": [
+        5,
+        21,
+        16,
+        28,
+        17,
+        25,
+        34,
+        10,
+        62
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6189",
+      "name": "豐藝",
+      "streak": 4,
+      "totalNet": 217,
+      "recentNets": [
+        58,
+        94,
+        16,
+        49
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3675",
+      "name": "德微",
+      "streak": 7,
+      "totalNet": 214,
+      "recentNets": [
+        40,
+        54,
+        25,
+        52,
+        3,
+        8,
+        32
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4909",
+      "name": "新復興",
+      "streak": 3,
+      "totalNet": 213,
+      "recentNets": [
+        91,
+        89,
+        33
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4933",
+      "name": "友輝",
+      "streak": 4,
+      "totalNet": 209,
+      "recentNets": [
+        63,
+        18,
+        32,
+        96
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2069",
+      "name": "運錩",
+      "streak": 3,
+      "totalNet": 209,
+      "recentNets": [
+        173,
+        15,
+        21
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1582",
+      "name": "信錦",
+      "streak": 4,
+      "totalNet": 207,
+      "recentNets": [
+        92,
+        59,
+        21,
+        35
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00730",
+      "name": "富邦臺灣優質高息",
+      "streak": 3,
+      "totalNet": 202,
+      "recentNets": [
+        87,
+        1,
+        114
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2419",
+      "name": "仲琦",
+      "streak": 3,
+      "totalNet": 198,
+      "recentNets": [
+        68,
+        44,
+        86
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1731",
+      "name": "美吾華",
+      "streak": 5,
+      "totalNet": 197,
+      "recentNets": [
+        4,
+        1,
+        41,
+        137,
+        14
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6753",
+      "name": "龍德造船",
+      "streak": 4,
+      "totalNet": 192,
+      "recentNets": [
+        153,
+        37,
+        1,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6541",
+      "name": "泰福-KY",
+      "streak": 5,
+      "totalNet": 189,
+      "recentNets": [
+        33,
+        90,
+        41,
+        15,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8104",
+      "name": "錸寶",
+      "streak": 4,
+      "totalNet": 189,
+      "recentNets": [
+        77,
+        32,
+        22,
+        58
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2375",
+      "name": "凱美",
+      "streak": 3,
+      "totalNet": 189,
+      "recentNets": [
+        45,
+        63,
+        81
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3004",
+      "name": "豐達科",
+      "streak": 3,
+      "totalNet": 188,
+      "recentNets": [
+        116,
+        15,
+        57
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6782",
+      "name": "視陽",
+      "streak": 4,
+      "totalNet": 184,
+      "recentNets": [
+        23,
+        67,
+        11,
+        83
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1464",
+      "name": "得力",
+      "streak": 3,
+      "totalNet": 184,
+      "recentNets": [
+        16,
+        29,
+        139
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8489",
+      "name": "三貝德",
+      "streak": 9,
+      "totalNet": 176,
+      "recentNets": [
+        38,
+        1,
+        4,
+        43,
+        16,
+        10,
+        20,
+        32,
+        12
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1529",
+      "name": "樂事綠能",
+      "streak": 4,
+      "totalNet": 176,
+      "recentNets": [
+        92,
+        19,
+        2,
+        63
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2613",
+      "name": "中櫃",
+      "streak": 4,
+      "totalNet": 170,
+      "recentNets": [
+        55,
+        68,
+        37,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8249",
+      "name": "菱光",
+      "streak": 4,
+      "totalNet": 166,
+      "recentNets": [
+        44,
+        33,
+        15,
+        74
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6491",
+      "name": "晶碩",
+      "streak": 4,
+      "totalNet": 165,
+      "recentNets": [
+        79,
+        32,
+        21,
+        33
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1455",
+      "name": "集盛",
+      "streak": 4,
+      "totalNet": 164,
+      "recentNets": [
+        25,
+        25,
+        7,
+        107
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6101",
+      "name": "寬魚國際",
+      "streak": 5,
+      "totalNet": 160,
+      "recentNets": [
+        27,
+        25,
+        57,
+        44,
+        7
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4155",
+      "name": "訊映",
+      "streak": 6,
+      "totalNet": 157,
+      "recentNets": [
+        98,
+        4,
+        5,
+        9,
+        31,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00936",
+      "name": "台新永續高息中小",
+      "streak": 3,
+      "totalNet": 153,
+      "recentNets": [
+        61,
+        25,
+        67
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8429",
+      "name": "金麗-KY",
+      "streak": 10,
+      "totalNet": 152,
+      "recentNets": [
+        15,
+        19,
+        15,
+        34,
+        21,
+        4,
+        15,
+        10,
+        8,
+        11
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6933",
+      "name": "AMAX-KY",
+      "streak": 3,
+      "totalNet": 149,
+      "recentNets": [
+        9,
+        30,
+        110
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1526",
+      "name": "日馳",
+      "streak": 4,
+      "totalNet": 148,
+      "recentNets": [
+        17,
+        42,
+        62,
+        27
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4148",
+      "name": "全宇生技-KY",
+      "streak": 9,
+      "totalNet": 147,
+      "recentNets": [
+        16,
+        26,
+        34,
+        20,
+        7,
+        10,
+        17,
+        7,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4106",
+      "name": "雃博",
+      "streak": 4,
+      "totalNet": 147,
+      "recentNets": [
+        63,
+        17,
+        20,
+        47
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3705",
+      "name": "永信",
+      "streak": 4,
+      "totalNet": 144,
+      "recentNets": [
+        22,
+        55,
+        26,
+        41
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6126",
+      "name": "信音",
+      "streak": 4,
+      "totalNet": 144,
+      "recentNets": [
+        81,
+        17,
+        8,
+        38
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00652",
+      "name": "富邦印度",
+      "streak": 3,
+      "totalNet": 144,
+      "recentNets": [
+        42,
+        86,
+        16
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3580",
+      "name": "友威科",
+      "streak": 5,
+      "totalNet": 142,
+      "recentNets": [
+        5,
+        68,
+        15,
+        36,
+        18
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6841",
+      "name": "長佳智能",
+      "streak": 5,
+      "totalNet": 142,
+      "recentNets": [
+        9,
+        23,
+        59,
+        2,
+        49
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5529",
+      "name": "鉅陞",
+      "streak": 5,
+      "totalNet": 141,
+      "recentNets": [
+        8,
+        78,
+        41,
+        3,
+        11
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1615",
+      "name": "大山",
+      "streak": 4,
+      "totalNet": 138,
+      "recentNets": [
+        60,
+        11,
+        18,
+        49
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1702",
+      "name": "南僑",
+      "streak": 4,
+      "totalNet": 137,
+      "recentNets": [
+        83,
+        18,
+        5,
+        31
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5328",
+      "name": "華容",
+      "streak": 3,
+      "totalNet": 137,
+      "recentNets": [
+        62,
+        24,
+        51
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4108",
+      "name": "懷特",
+      "streak": 4,
+      "totalNet": 135,
+      "recentNets": [
+        62,
+        56,
+        4,
+        13
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1590",
+      "name": "亞德客-KY",
+      "streak": 3,
+      "totalNet": 135,
+      "recentNets": [
+        73,
+        3,
+        59
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8464",
+      "name": "億豐",
+      "streak": 3,
+      "totalNet": 134,
+      "recentNets": [
+        15,
+        38,
+        81
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2029",
+      "name": "盛餘",
+      "streak": 4,
+      "totalNet": 131,
+      "recentNets": [
+        36,
+        5,
+        54,
+        36
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6532",
+      "name": "瑞耘",
+      "streak": 4,
+      "totalNet": 131,
+      "recentNets": [
+        24,
+        8,
+        9,
+        90
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1540",
+      "name": "喬福",
+      "streak": 10,
+      "totalNet": 126,
+      "recentNets": [
+        17,
+        1,
+        12,
+        22,
+        8,
+        16,
+        13,
+        16,
+        17,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6561",
+      "name": "是方",
+      "streak": 7,
+      "totalNet": 124,
+      "recentNets": [
+        15,
+        18,
+        8,
+        15,
+        31,
+        17,
+        20
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2753",
+      "name": "八方雲集",
+      "streak": 6,
+      "totalNet": 123,
+      "recentNets": [
+        4,
+        15,
+        9,
+        34,
+        3,
+        58
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8114",
+      "name": "振樺電",
+      "streak": 4,
+      "totalNet": 122,
+      "recentNets": [
+        57,
+        13,
+        9,
+        43
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2397",
+      "name": "友通",
+      "streak": 4,
+      "totalNet": 120,
+      "recentNets": [
+        17,
+        38,
+        3,
+        62
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6220",
+      "name": "岳豐",
+      "streak": 4,
+      "totalNet": 120,
+      "recentNets": [
+        55,
+        23,
+        12,
+        30
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6208",
+      "name": "日揚",
+      "streak": 4,
+      "totalNet": 118,
+      "recentNets": [
+        25,
+        5,
+        22,
+        66
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2415",
+      "name": "錩新",
+      "streak": 10,
+      "totalNet": 117,
+      "recentNets": [
+        4,
+        6,
+        47,
+        27,
+        5,
+        2,
+        12,
+        4,
+        8,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5474",
+      "name": "聰泰",
+      "streak": 7,
+      "totalNet": 115,
+      "recentNets": [
+        13,
+        6,
+        14,
+        36,
+        11,
+        14,
+        21
+      ],
+      "brokers": []
+    },
+    {
+      "id": "9917",
+      "name": "中保科",
+      "streak": 4,
+      "totalNet": 115,
+      "recentNets": [
+        24,
+        42,
+        20,
+        29
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8255",
+      "name": "朋程",
+      "streak": 4,
+      "totalNet": 114,
+      "recentNets": [
+        47,
+        14,
+        1,
+        52
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1713",
+      "name": "國化",
+      "streak": 4,
+      "totalNet": 112,
+      "recentNets": [
+        29,
+        47,
+        14,
+        22
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4133",
+      "name": "亞諾法",
+      "streak": 10,
+      "totalNet": 109,
+      "recentNets": [
+        29,
+        18,
+        8,
+        1,
+        10,
+        5,
+        16,
+        8,
+        6,
+        8
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3716",
+      "name": "中化控股",
+      "streak": 4,
+      "totalNet": 109,
+      "recentNets": [
+        9,
+        21,
+        16,
+        63
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3540",
+      "name": "曜越",
+      "streak": 4,
+      "totalNet": 107,
+      "recentNets": [
+        23,
+        6,
+        42,
+        36
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1321",
+      "name": "大洋",
+      "streak": 4,
+      "totalNet": 106,
+      "recentNets": [
+        3,
+        38,
+        10,
+        55
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6435",
+      "name": "大中",
+      "streak": 4,
+      "totalNet": 106,
+      "recentNets": [
+        44,
+        25,
+        20,
+        17
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1442",
+      "name": "名軒",
+      "streak": 6,
+      "totalNet": 103,
+      "recentNets": [
+        13,
+        4,
+        15,
+        9,
+        34,
+        28
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6240",
+      "name": "松崗",
+      "streak": 3,
+      "totalNet": 103,
+      "recentNets": [
+        66,
+        13,
+        24
+      ],
+      "brokers": []
+    },
+    {
+      "id": "7855",
+      "name": "和運租車",
+      "streak": 4,
+      "totalNet": 101,
+      "recentNets": [
+        36,
+        12,
+        5,
+        48
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3484",
+      "name": "崧騰",
+      "streak": 5,
+      "totalNet": 100,
+      "recentNets": [
+        10,
+        21,
+        15,
+        10,
+        44
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3290",
+      "name": "東浦",
+      "streak": 3,
+      "totalNet": 98,
+      "recentNets": [
+        22,
+        18,
+        58
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4942",
+      "name": "嘉彰",
+      "streak": 4,
+      "totalNet": 96,
+      "recentNets": [
+        3,
+        2,
+        83,
+        8
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2707",
+      "name": "晶華",
+      "streak": 3,
+      "totalNet": 93,
+      "recentNets": [
+        17,
+        14,
+        62
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8499",
+      "name": "鼎炫-KY",
+      "streak": 10,
+      "totalNet": 92,
+      "recentNets": [
+        2,
+        12,
+        3,
+        15,
+        4,
+        5,
+        17,
+        9,
+        1,
+        24
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3615",
+      "name": "安可",
+      "streak": 4,
+      "totalNet": 92,
+      "recentNets": [
+        33,
+        14,
+        2,
+        43
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4536",
+      "name": "拓凱",
+      "streak": 4,
+      "totalNet": 92,
+      "recentNets": [
+        46,
+        9,
+        13,
+        24
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6275",
+      "name": "元山",
+      "streak": 4,
+      "totalNet": 91,
+      "recentNets": [
+        41,
+        18,
+        21,
+        11
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00928",
+      "name": "中信上櫃ESG 30",
+      "streak": 4,
+      "totalNet": 90,
+      "recentNets": [
+        6,
+        16,
+        12,
+        56
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4198",
+      "name": "欣大健康",
+      "streak": 9,
+      "totalNet": 89,
+      "recentNets": [
+        6,
+        1,
+        19,
+        4,
+        8,
+        8,
+        9,
+        31,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6122",
+      "name": "擎邦",
+      "streak": 3,
+      "totalNet": 89,
+      "recentNets": [
+        31,
+        32,
+        26
+      ],
+      "brokers": []
+    },
+    {
+      "id": "7821",
+      "name": "神數",
+      "streak": 4,
+      "totalNet": 87,
+      "recentNets": [
+        7,
+        40,
+        11,
+        29
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8916",
+      "name": "光隆",
+      "streak": 3,
+      "totalNet": 87,
+      "recentNets": [
+        25,
+        38,
+        24
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2204",
+      "name": "中華",
+      "streak": 4,
+      "totalNet": 86,
+      "recentNets": [
+        53,
+        10,
+        13,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2816",
+      "name": "旺旺保",
+      "streak": 3,
+      "totalNet": 86,
+      "recentNets": [
+        50,
+        28,
+        8
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6475",
+      "name": "智賦科",
+      "streak": 4,
+      "totalNet": 81,
+      "recentNets": [
+        3,
+        19,
+        10,
+        49
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6266",
+      "name": "泰詠",
+      "streak": 4,
+      "totalNet": 80,
+      "recentNets": [
+        26,
+        25,
+        11,
+        18
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2230",
+      "name": "泰茂",
+      "streak": 4,
+      "totalNet": 74,
+      "recentNets": [
+        19,
+        6,
+        15,
+        34
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1323",
+      "name": "永裕",
+      "streak": 5,
+      "totalNet": 73,
+      "recentNets": [
+        55,
+        1,
+        5,
+        11,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2731",
+      "name": "雄獅",
+      "streak": 4,
+      "totalNet": 73,
+      "recentNets": [
+        16,
+        40,
+        10,
+        7
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5538",
+      "name": "東明-KY",
+      "streak": 4,
+      "totalNet": 72,
+      "recentNets": [
+        12,
+        13,
+        28,
+        19
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8466",
+      "name": "美吉吉-KY",
+      "streak": 3,
+      "totalNet": 71,
+      "recentNets": [
+        9,
+        25,
+        37
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2450",
+      "name": "神腦",
+      "streak": 5,
+      "totalNet": 70,
+      "recentNets": [
+        2,
+        29,
+        11,
+        23,
+        5
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6216",
+      "name": "居易",
+      "streak": 4,
+      "totalNet": 70,
+      "recentNets": [
+        11,
+        41,
+        5,
+        13
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5272",
+      "name": "笙科",
+      "streak": 9,
+      "totalNet": 69,
+      "recentNets": [
+        4,
+        3,
+        18,
+        5,
+        6,
+        9,
+        4,
+        5,
+        15
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6668",
+      "name": "中揚光",
+      "streak": 4,
+      "totalNet": 69,
+      "recentNets": [
+        29,
+        8,
+        5,
+        27
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4119",
+      "name": "旭富",
+      "streak": 4,
+      "totalNet": 68,
+      "recentNets": [
+        10,
+        7,
+        45,
+        6
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8038",
+      "name": "長園科",
+      "streak": 4,
+      "totalNet": 68,
+      "recentNets": [
+        30,
+        9,
+        19,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8045",
+      "name": "達運光電",
+      "streak": 5,
+      "totalNet": 67,
+      "recentNets": [
+        23,
+        23,
+        5,
+        7,
+        9
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2832",
+      "name": "台產",
+      "streak": 4,
+      "totalNet": 66,
+      "recentNets": [
+        6,
+        19,
+        15,
+        26
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4565",
+      "name": "宏偉",
+      "streak": 5,
+      "totalNet": 64,
+      "recentNets": [
+        38,
+        6,
+        2,
+        6,
+        12
+      ],
+      "brokers": []
+    },
+    {
+      "id": "7825",
+      "name": "和亞智慧",
+      "streak": 5,
+      "totalNet": 62,
+      "recentNets": [
+        1,
+        1,
+        8,
+        33,
+        19
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2482",
+      "name": "連宇",
+      "streak": 4,
+      "totalNet": 60,
+      "recentNets": [
+        18,
+        11,
+        8,
+        23
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8341",
+      "name": "日友",
+      "streak": 4,
+      "totalNet": 59,
+      "recentNets": [
+        11,
+        10,
+        15,
+        23
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8426",
+      "name": "紅木-KY",
+      "streak": 8,
+      "totalNet": 56,
+      "recentNets": [
+        18,
+        17,
+        3,
+        4,
+        4,
+        2,
+        4,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00639",
+      "name": "富邦深100",
+      "streak": 3,
+      "totalNet": 56,
+      "recentNets": [
+        5,
+        41,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8908",
+      "name": "欣雄",
+      "streak": 5,
+      "totalNet": 53,
+      "recentNets": [
+        13,
+        10,
+        6,
+        18,
+        6
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4503",
+      "name": "金雨",
+      "streak": 4,
+      "totalNet": 53,
+      "recentNets": [
+        12,
+        31,
+        9,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6248",
+      "name": "沛波",
+      "streak": 9,
+      "totalNet": 52,
+      "recentNets": [
+        9,
+        1,
+        5,
+        11,
+        1,
+        4,
+        5,
+        7,
+        9
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1225",
+      "name": "福懋油",
+      "streak": 5,
+      "totalNet": 51,
+      "recentNets": [
+        8,
+        12,
+        3,
+        24,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8048",
+      "name": "德勝",
+      "streak": 3,
+      "totalNet": 50,
+      "recentNets": [
+        15,
+        23,
+        12
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4173",
+      "name": "久裕",
+      "streak": 6,
+      "totalNet": 48,
+      "recentNets": [
+        7,
+        10,
+        10,
+        13,
+        1,
+        7
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2440",
+      "name": "太空梭",
+      "streak": 4,
+      "totalNet": 48,
+      "recentNets": [
+        22,
+        4,
+        7,
+        15
+      ],
+      "brokers": []
+    },
+    {
+      "id": "9930",
+      "name": "中聯資源",
+      "streak": 5,
+      "totalNet": 47,
+      "recentNets": [
+        2,
+        10,
+        10,
+        12,
+        13
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3284",
+      "name": "太普高",
+      "streak": 4,
+      "totalNet": 47,
+      "recentNets": [
+        8,
+        32,
+        4,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3713",
+      "name": "新晶投控",
+      "streak": 4,
+      "totalNet": 46,
+      "recentNets": [
+        9,
+        14,
+        11,
+        12
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5315",
+      "name": "光聯",
+      "streak": 4,
+      "totalNet": 46,
+      "recentNets": [
+        12,
+        7,
+        4,
+        23
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4171",
+      "name": "瑞基",
+      "streak": 9,
+      "totalNet": 45,
+      "recentNets": [
+        2,
+        3,
+        3,
+        11,
+        11,
+        4,
+        3,
+        2,
+        6
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5278",
+      "name": "尚凡*",
+      "streak": 5,
+      "totalNet": 45,
+      "recentNets": [
+        10,
+        8,
+        2,
+        5,
+        20
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8162",
+      "name": "微矽電子-創",
+      "streak": 3,
+      "totalNet": 45,
+      "recentNets": [
+        18,
+        1,
+        26
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6698",
+      "name": "旭暉應材",
+      "streak": 4,
+      "totalNet": 44,
+      "recentNets": [
+        5,
+        7,
+        27,
+        5
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6183",
+      "name": "關貿",
+      "streak": 5,
+      "totalNet": 41,
+      "recentNets": [
+        1,
+        8,
+        19,
+        10,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2239",
+      "name": "英利-KY",
+      "streak": 4,
+      "totalNet": 40,
+      "recentNets": [
+        10,
+        19,
+        10,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3128",
+      "name": "昇銳",
+      "streak": 9,
+      "totalNet": 39,
+      "recentNets": [
+        1,
+        4,
+        3,
+        7,
+        8,
+        2,
+        3,
+        5,
+        6
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4137",
+      "name": "麗豐-KY",
+      "streak": 4,
+      "totalNet": 39,
+      "recentNets": [
+        5,
+        20,
+        10,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1806",
+      "name": "冠軍",
+      "streak": 4,
+      "totalNet": 38,
+      "recentNets": [
+        20,
+        8,
+        7,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2249",
+      "name": "湧盛",
+      "streak": 4,
+      "totalNet": 38,
+      "recentNets": [
+        10,
+        3,
+        5,
+        20
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3679",
+      "name": "新至陞",
+      "streak": 4,
+      "totalNet": 35,
+      "recentNets": [
+        10,
+        13,
+        2,
+        10
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2642",
+      "name": "宅配通",
+      "streak": 6,
+      "totalNet": 34,
+      "recentNets": [
+        8,
+        1,
+        14,
+        2,
+        6,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6516",
+      "name": "勤崴國際",
+      "streak": 4,
+      "totalNet": 33,
+      "recentNets": [
+        11,
+        12,
+        6,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5228",
+      "name": "鈺鎧",
+      "streak": 3,
+      "totalNet": 33,
+      "recentNets": [
+        1,
+        29,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3313",
+      "name": "斐成",
+      "streak": 5,
+      "totalNet": 32,
+      "recentNets": [
+        3,
+        20,
+        4,
+        2,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6486",
+      "name": "互動",
+      "streak": 3,
+      "totalNet": 32,
+      "recentNets": [
+        6,
+        7,
+        19
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3232",
+      "name": "昱捷",
+      "streak": 10,
+      "totalNet": 31,
+      "recentNets": [
+        14,
+        5,
+        1,
+        2,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8121",
+      "name": "越峰",
+      "streak": 4,
+      "totalNet": 30,
+      "recentNets": [
+        10,
+        11,
+        3,
+        6
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1903",
+      "name": "士紙",
+      "streak": 3,
+      "totalNet": 29,
+      "recentNets": [
+        6,
+        19,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2524",
+      "name": "京城",
+      "streak": 4,
+      "totalNet": 28,
+      "recentNets": [
+        10,
+        6,
+        8,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5609",
+      "name": "中菲行",
+      "streak": 3,
+      "totalNet": 28,
+      "recentNets": [
+        11,
+        14,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6230",
+      "name": "尼得科超眾",
+      "streak": 4,
+      "totalNet": 27,
+      "recentNets": [
+        12,
+        1,
+        11,
+        3
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2348",
+      "name": "海悅",
+      "streak": 3,
+      "totalNet": 27,
+      "recentNets": [
+        6,
+        8,
+        13
+      ],
+      "brokers": []
+    },
+    {
+      "id": "7869",
+      "name": "宏于電機",
+      "streak": 4,
+      "totalNet": 26,
+      "recentNets": [
+        3,
+        8,
+        10,
+        5
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6225",
+      "name": "天瀚",
+      "streak": 4,
+      "totalNet": 25,
+      "recentNets": [
+        10,
+        4,
+        5,
+        6
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2373",
+      "name": "震旦行",
+      "streak": 4,
+      "totalNet": 23,
+      "recentNets": [
+        2,
+        7,
+        8,
+        6
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2237",
+      "name": "華德動能-創",
+      "streak": 3,
+      "totalNet": 23,
+      "recentNets": [
+        12,
+        2,
+        9
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4935",
+      "name": "茂林-KY",
+      "streak": 3,
+      "totalNet": 23,
+      "recentNets": [
+        9,
+        5,
+        9
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1256",
+      "name": "鮮活果汁-KY",
+      "streak": 5,
+      "totalNet": 22,
+      "recentNets": [
+        3,
+        7,
+        1,
+        3,
+        8
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4552",
+      "name": "力達-KY",
+      "streak": 4,
+      "totalNet": 22,
+      "recentNets": [
+        5,
+        2,
+        7,
+        8
+      ],
+      "brokers": []
+    },
+    {
+      "id": "5438",
+      "name": "東友",
+      "streak": 4,
+      "totalNet": 22,
+      "recentNets": [
+        10,
+        1,
+        4,
+        7
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6161",
+      "name": "捷波",
+      "streak": 4,
+      "totalNet": 22,
+      "recentNets": [
+        8,
+        2,
+        3,
+        9
+      ],
+      "brokers": []
+    },
+    {
+      "id": "7566",
+      "name": "亞果遊艇",
+      "streak": 6,
+      "totalNet": 21,
+      "recentNets": [
+        1,
+        6,
+        2,
+        5,
+        3,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1906",
+      "name": "寶隆",
+      "streak": 4,
+      "totalNet": 19,
+      "recentNets": [
+        13,
+        2,
+        2,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2434",
+      "name": "統懋",
+      "streak": 4,
+      "totalNet": 19,
+      "recentNets": [
+        5,
+        4,
+        9,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6552",
+      "name": "易華電",
+      "streak": 4,
+      "totalNet": 19,
+      "recentNets": [
+        15,
+        1,
+        2,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00944",
+      "name": "野村趨勢動能高息",
+      "streak": 4,
+      "totalNet": 19,
+      "recentNets": [
+        11,
+        3,
+        3,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "7556",
+      "name": "意德士",
+      "streak": 4,
+      "totalNet": 18,
+      "recentNets": [
+        8,
+        7,
+        1,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "7913",
+      "name": "通寶半導體",
+      "streak": 3,
+      "totalNet": 18,
+      "recentNets": [
+        2,
+        14,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4111",
+      "name": "濟生",
+      "streak": 3,
+      "totalNet": 17,
+      "recentNets": [
+        2,
+        9,
+        6
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1535",
+      "name": "中宇",
+      "streak": 3,
+      "totalNet": 13,
+      "recentNets": [
+        6,
+        5,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6171",
+      "name": "大城地產",
+      "streak": 4,
+      "totalNet": 10,
+      "recentNets": [
+        5,
+        1,
+        2,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4107",
+      "name": "邦特",
+      "streak": 3,
+      "totalNet": 10,
+      "recentNets": [
+        4,
+        4,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8463",
+      "name": "潤泰材",
+      "streak": 3,
+      "totalNet": 10,
+      "recentNets": [
+        7,
+        1,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2722",
+      "name": "夏都",
+      "streak": 4,
+      "totalNet": 8,
+      "recentNets": [
+        2,
+        2,
+        3,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "3684",
+      "name": "榮昌",
+      "streak": 4,
+      "totalNet": 8,
+      "recentNets": [
+        1,
+        1,
+        2,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1530",
+      "name": "亞崴",
+      "streak": 3,
+      "totalNet": 8,
+      "recentNets": [
+        3,
+        4,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8446",
+      "name": "華研",
+      "streak": 3,
+      "totalNet": 8,
+      "recentNets": [
+        1,
+        2,
+        5
+      ],
+      "brokers": []
+    },
+    {
+      "id": "00949",
+      "name": "復華日本龍頭",
+      "streak": 3,
+      "totalNet": 8,
+      "recentNets": [
+        4,
+        2,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "4745",
+      "name": "合富-KY",
+      "streak": 4,
+      "totalNet": 7,
+      "recentNets": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "6113",
+      "name": "亞矽",
+      "streak": 4,
+      "totalNet": 7,
+      "recentNets": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "1599",
+      "name": "宏佳騰",
+      "streak": 3,
+      "totalNet": 7,
+      "recentNets": [
+        1,
+        4,
+        2
+      ],
+      "brokers": []
+    },
+    {
+      "id": "8481",
+      "name": "政伸",
+      "streak": 3,
+      "totalNet": 7,
+      "recentNets": [
+        1,
+        2,
+        4
+      ],
+      "brokers": []
+    },
+    {
+      "id": "7803",
+      "name": "雲象科技-創",
+      "streak": 4,
+      "totalNet": 6,
+      "recentNets": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "brokers": []
+    },
+    {
+      "id": "2945",
+      "name": "三商家購",
+      "streak": 3,
+      "totalNet": 4,
+      "recentNets": [
+        1,
+        2,
+        1
+      ],
+      "brokers": []
+    }
+  ],
+  "priceRecovery": [
+    {
+      "id": "3704",
+      "name": "合勤控",
+      "gain": 16.7,
+      "latestClose": 40.5,
+      "volRatio": 1.79
+    },
+    {
+      "id": "5490",
+      "name": "同亨",
+      "gain": 27.3,
+      "latestClose": 36.4,
+      "volRatio": 2.1
+    },
+    {
+      "id": "3029",
+      "name": "零壹",
+      "gain": 15.6,
+      "latestClose": 151.5,
+      "volRatio": 1.67
+    },
+    {
+      "id": "4919",
+      "name": "新唐",
+      "gain": 8.9,
+      "latestClose": 103,
+      "volRatio": 1.54
+    },
+    {
+      "id": "8099",
+      "name": "大世科",
+      "gain": 7.5,
+      "latestClose": 200.5,
+      "volRatio": 1.61
+    },
+    {
+      "id": "2359",
+      "name": "所羅門",
+      "gain": 5.7,
+      "latestClose": 95.3,
+      "volRatio": 1.67
+    },
+    {
+      "id": "6416",
+      "name": "瑞祺電通",
+      "gain": 9.1,
+      "latestClose": 125.5,
+      "volRatio": 1.82
+    },
+    {
+      "id": "3234",
+      "name": "光環",
+      "gain": 6.5,
+      "latestClose": 131,
+      "volRatio": 1.65
+    },
+    {
+      "id": "6690",
+      "name": "安碁資訊",
+      "gain": 27.2,
+      "latestClose": 295,
+      "volRatio": 1.46
+    },
+    {
+      "id": "4174",
+      "name": "浩鼎",
+      "gain": 27.2,
+      "latestClose": 82.4,
+      "volRatio": 1.55
+    },
+    {
+      "id": "00875",
+      "name": "國泰網路資安",
+      "gain": 9,
+      "latestClose": 68.6,
+      "volRatio": 1.81
+    },
+    {
+      "id": "5203",
+      "name": "訊連",
+      "gain": 5.3,
+      "latestClose": 58.1,
+      "volRatio": 2.07
+    },
+    {
+      "id": "8289",
+      "name": "泰藝",
+      "gain": 6.5,
+      "latestClose": 44.75,
+      "volRatio": 1.52
+    },
+    {
+      "id": "8234",
+      "name": "新漢",
+      "gain": 28,
+      "latestClose": 63.6,
+      "volRatio": 1.86
+    },
+    {
+      "id": "2495",
+      "name": "普安",
+      "gain": 5.5,
+      "latestClose": 28.55,
+      "volRatio": 1.34
+    },
+    {
+      "id": "6166",
+      "name": "凌華",
+      "gain": 12.5,
+      "latestClose": 102.5,
+      "volRatio": 1.45
+    },
+    {
+      "id": "8050",
+      "name": "廣積",
+      "gain": 13.5,
+      "latestClose": 57.1,
+      "volRatio": 1.45
+    },
+    {
+      "id": "7714",
+      "name": "創泓科技",
+      "gain": 19.9,
+      "latestClose": 172,
+      "volRatio": 2.09
+    },
+    {
+      "id": "6811",
+      "name": "宏碁資訊",
+      "gain": 11.1,
+      "latestClose": 261,
+      "volRatio": 1.81
+    },
+    {
+      "id": "6272",
+      "name": "驊陞",
+      "gain": 16.1,
+      "latestClose": 25.3,
+      "volRatio": 1.98
+    },
+    {
+      "id": "6870",
+      "name": "騰雲",
+      "gain": 6.8,
+      "latestClose": 647,
+      "volRatio": 1.41
+    },
+    {
+      "id": "6156",
+      "name": "松上",
+      "gain": 8.1,
+      "latestClose": 22.75,
+      "volRatio": 1.35
+    },
+    {
+      "id": "8374",
+      "name": "羅昇",
+      "gain": 6.8,
+      "latestClose": 62.5,
+      "volRatio": 1.55
+    },
+    {
+      "id": "4556",
+      "name": "旭然",
+      "gain": 13.5,
+      "latestClose": 99.4,
+      "volRatio": 1.58
+    },
+    {
+      "id": "7932",
+      "name": "昱鐳應材",
+      "gain": 25.1,
+      "latestClose": 229.5,
+      "volRatio": 1.45
+    },
+    {
+      "id": "1591",
+      "name": "駿吉-KY",
+      "gain": 14.7,
+      "latestClose": 36.65,
+      "volRatio": 1.55
+    },
+    {
+      "id": "2849",
+      "name": "安泰銀",
+      "gain": 6.4,
+      "latestClose": 16.55,
+      "volRatio": 1.39
+    },
+    {
+      "id": "7689",
+      "name": "大鵬科CLMX",
+      "gain": 6.5,
+      "latestClose": 138.5,
+      "volRatio": 1.48
+    },
+    {
+      "id": "6752",
+      "name": "叡揚",
+      "gain": 13.3,
+      "latestClose": 99.8,
+      "volRatio": 1.93
+    },
+    {
+      "id": "6922",
+      "name": "宸曜",
+      "gain": 5.7,
+      "latestClose": 212,
+      "volRatio": 1.64
+    },
+    {
+      "id": "4563",
+      "name": "百德",
+      "gain": 10.3,
+      "latestClose": 53.6,
+      "volRatio": 1.6
+    },
+    {
+      "id": "6579",
+      "name": "研揚",
+      "gain": 7.4,
+      "latestClose": 146,
+      "volRatio": 1.32
+    },
+    {
+      "id": "6938",
+      "name": "藍新資訊",
+      "gain": 6.5,
+      "latestClose": 83.9,
+      "volRatio": 1.5
+    },
+    {
+      "id": "8466",
+      "name": "美吉吉-KY",
+      "gain": 20.6,
+      "latestClose": 19.3,
+      "volRatio": 1.85
+    },
+    {
+      "id": "1623",
+      "name": "大東電",
+      "gain": 13.3,
+      "latestClose": 170,
+      "volRatio": 1.45
+    },
+    {
+      "id": "6225",
+      "name": "天瀚",
+      "gain": 22.6,
+      "latestClose": 110,
+      "volRatio": 1.7
+    },
+    {
+      "id": "6593",
+      "name": "台灣銘板",
+      "gain": 15.3,
+      "latestClose": 35.1,
+      "volRatio": 1.85
+    },
+    {
+      "id": "7913",
+      "name": "通寶半導體",
+      "gain": 29.6,
+      "latestClose": 293,
+      "volRatio": 1.85
+    },
+    {
+      "id": "4951",
+      "name": "精拓科",
+      "gain": 6,
+      "latestClose": 77.8,
+      "volRatio": 1.4
+    },
+    {
+      "id": "7785",
+      "name": "北祥科服",
+      "gain": 41,
+      "latestClose": 36.8,
+      "volRatio": 1.91
+    },
+    {
+      "id": "6114",
+      "name": "久威",
+      "gain": 7.3,
+      "latestClose": 21.25,
+      "volRatio": 1.83
+    },
+    {
+      "id": "6634",
+      "name": "欣耀",
+      "gain": 5,
+      "latestClose": 60.7,
+      "volRatio": 1.65
+    },
+    {
+      "id": "7902",
+      "name": "宇越生醫*",
+      "gain": 9.6,
+      "latestClose": 29.6,
+      "volRatio": 1.41
+    },
+    {
+      "id": "1570",
+      "name": "力肯",
+      "gain": 11.3,
+      "latestClose": 30,
+      "volRatio": 1.37
+    },
+    {
+      "id": "7747",
+      "name": "昕奇雲端",
+      "gain": 14.7,
+      "latestClose": 129,
+      "volRatio": 2.02
+    },
+    {
+      "id": "3297",
+      "name": "杭特",
+      "gain": 10,
+      "latestClose": 26.85,
+      "volRatio": 1.31
+    },
+    {
+      "id": "5254",
+      "name": "欣訊科技",
+      "gain": 15.9,
+      "latestClose": 36.4,
+      "volRatio": 1.64
+    },
+    {
+      "id": "6665",
+      "name": "康聯生醫",
+      "gain": 14.5,
+      "latestClose": 17,
+      "volRatio": 1.35
+    },
+    {
+      "id": "6599",
+      "name": "普達系統",
+      "gain": 31,
+      "latestClose": 38,
+      "volRatio": 1.88
+    },
+    {
+      "id": "6868",
+      "name": "采威國際",
+      "gain": 13.7,
+      "latestClose": 24.45,
+      "volRatio": 1.96
+    },
+    {
+      "id": "5301",
+      "name": "寶得利",
+      "gain": 5.1,
+      "latestClose": 7.36,
+      "volRatio": 1.33
+    }
+  ],
+  "steadyRise": [
+    {
+      "id": "6199",
+      "name": "天品",
+      "gain": 4.9,
+      "upDays": 7,
+      "cv": 0.06,
+      "avgVolK": 10186,
+      "latestClose": 181
+    },
+    {
+      "id": "2254",
+      "name": "巨鎧精密-創",
+      "gain": 9.6,
+      "upDays": 8,
+      "cv": 0.16,
+      "avgVolK": 3168,
+      "latestClose": 120
+    }
+  ],
+  "breakout": [
+    {
+      "id": "8422",
+      "name": "可寧衛*",
+      "baseCV": 0.047,
+      "breakGain": 5.5,
+      "volSurge": 1.8,
+      "latestClose": 23.2
+    },
+    {
+      "id": "8050",
+      "name": "廣積",
+      "baseCV": 0.037,
+      "breakGain": 5.7,
+      "volSurge": 1.7,
+      "latestClose": 57.1
+    },
+    {
+      "id": "3022",
+      "name": "威強電",
+      "baseCV": 0.042,
+      "breakGain": 7.8,
+      "volSurge": 2.3,
+      "latestClose": 80.6
+    }
+  ],
+  "threeInstitutional": [
+    {
+      "id": "3481",
+      "name": "群創",
+      "totalNet": 12504,
+      "foreign": 12268,
+      "trust": 13,
+      "dealer": 223
+    },
+    {
+      "id": "2412",
+      "name": "中華電",
+      "totalNet": 8372,
+      "foreign": 8259,
+      "trust": 20,
+      "dealer": 93
+    },
+    {
+      "id": "2891",
+      "name": "中信金",
+      "totalNet": 8282,
+      "foreign": 6866,
+      "trust": 500,
+      "dealer": 916
+    },
+    {
+      "id": "6770",
+      "name": "力積電",
+      "totalNet": 5611,
+      "foreign": 5280,
+      "trust": 7,
+      "dealer": 324
+    },
+    {
+      "id": "2449",
+      "name": "京元電子",
+      "totalNet": 4747,
+      "foreign": 4597,
+      "trust": 3,
+      "dealer": 147
+    },
+    {
+      "id": "2324",
+      "name": "仁寶",
+      "totalNet": 4225,
+      "foreign": 3916,
+      "trust": 10,
+      "dealer": 299
+    },
+    {
+      "id": "2880",
+      "name": "華南金",
+      "totalNet": 3342,
+      "foreign": 1709,
+      "trust": 818,
+      "dealer": 815
+    },
+    {
+      "id": "2317",
+      "name": "鴻海",
+      "totalNet": 3152,
+      "foreign": 2483,
+      "trust": 210,
+      "dealer": 459
+    },
+    {
+      "id": "2883",
+      "name": "凱基金",
+      "totalNet": 2594,
+      "foreign": 1362,
+      "trust": 125,
+      "dealer": 1107
+    },
+    {
+      "id": "3706",
+      "name": "神達",
+      "totalNet": 2546,
+      "foreign": 2428,
+      "trust": 7,
+      "dealer": 111
+    },
+    {
+      "id": "1216",
+      "name": "統一",
+      "totalNet": 2207,
+      "foreign": 2012,
+      "trust": 24,
+      "dealer": 171
+    },
+    {
+      "id": "3045",
+      "name": "台灣大",
+      "totalNet": 1875,
+      "foreign": 1696,
+      "trust": 9,
+      "dealer": 170
+    },
+    {
+      "id": "2377",
+      "name": "微星",
+      "totalNet": 1600,
+      "foreign": 1312,
+      "trust": 233,
+      "dealer": 55
+    },
+    {
+      "id": "2542",
+      "name": "興富發",
+      "totalNet": 1594,
+      "foreign": 996,
+      "trust": 537,
+      "dealer": 61
+    },
+    {
+      "id": "2353",
+      "name": "宏碁",
+      "totalNet": 1505,
+      "foreign": 920,
+      "trust": 448,
+      "dealer": 137
+    },
+    {
+      "id": "2337",
+      "name": "旺宏",
+      "totalNet": 1228,
+      "foreign": 756,
+      "trust": 3,
+      "dealer": 469
+    },
+    {
+      "id": "2382",
+      "name": "廣達",
+      "totalNet": 1220,
+      "foreign": 1012,
+      "trust": 158,
+      "dealer": 50
+    },
+    {
+      "id": "1477",
+      "name": "聚陽",
+      "totalNet": 758,
+      "foreign": 130,
+      "trust": 595,
+      "dealer": 33
+    },
+    {
+      "id": "2498",
+      "name": "宏達電",
+      "totalNet": 698,
+      "foreign": 675,
+      "trust": 3,
+      "dealer": 20
+    },
+    {
+      "id": "6446",
+      "name": "藥華藥",
+      "totalNet": 688,
+      "foreign": 661,
+      "trust": 17,
+      "dealer": 10
+    },
+    {
+      "id": "3042",
+      "name": "晶技",
+      "totalNet": 657,
+      "foreign": 644,
+      "trust": 1,
+      "dealer": 12
+    },
+    {
+      "id": "2360",
+      "name": "致茂",
+      "totalNet": 443,
+      "foreign": 380,
+      "trust": 19,
+      "dealer": 44
+    },
+    {
+      "id": "6278",
+      "name": "台表科",
+      "totalNet": 423,
+      "foreign": 304,
+      "trust": 106,
+      "dealer": 13
+    },
+    {
+      "id": "5876",
+      "name": "上海商銀",
+      "totalNet": 384,
+      "foreign": 175,
+      "trust": 52,
+      "dealer": 157
+    },
+    {
+      "id": "6257",
+      "name": "矽格",
+      "totalNet": 335,
+      "foreign": 321,
+      "trust": 1,
+      "dealer": 13
+    },
+    {
+      "id": "3293",
+      "name": "鈊象",
+      "totalNet": 295,
+      "foreign": 214,
+      "trust": 68,
+      "dealer": 13
+    },
+    {
+      "id": "1513",
+      "name": "中興電",
+      "totalNet": 289,
+      "foreign": 155,
+      "trust": 115,
+      "dealer": 19
+    },
+    {
+      "id": "4939",
+      "name": "亞電",
+      "totalNet": 269,
+      "foreign": 115,
+      "trust": 149,
+      "dealer": 5
+    },
+    {
+      "id": "4772",
+      "name": "台特化",
+      "totalNet": 243,
+      "foreign": 201,
+      "trust": 41,
+      "dealer": 1
+    },
+    {
+      "id": "4961",
+      "name": "天鈺",
+      "totalNet": 230,
+      "foreign": 206,
+      "trust": 4,
+      "dealer": 20
+    },
+    {
+      "id": "3491",
+      "name": "昇達科",
+      "totalNet": 223,
+      "foreign": 66,
+      "trust": 132,
+      "dealer": 25
+    },
+    {
+      "id": "6691",
+      "name": "洋基工程",
+      "totalNet": 212,
+      "foreign": 99,
+      "trust": 89,
+      "dealer": 24
+    },
+    {
+      "id": "2329",
+      "name": "華泰",
+      "totalNet": 164,
+      "foreign": 90,
+      "trust": 70,
+      "dealer": 4
+    },
+    {
+      "id": "8070",
+      "name": "長華*",
+      "totalNet": 157,
+      "foreign": 152,
+      "trust": 2,
+      "dealer": 3
+    },
+    {
+      "id": "6202",
+      "name": "盛群",
+      "totalNet": 111,
+      "foreign": 86,
+      "trust": 21,
+      "dealer": 4
+    },
+    {
+      "id": "6789",
+      "name": "采鈺",
+      "totalNet": 108,
+      "foreign": 106,
+      "trust": 1,
+      "dealer": 1
+    },
+    {
+      "id": "4973",
+      "name": "廣穎",
+      "totalNet": 103,
+      "foreign": 31,
+      "trust": 71,
+      "dealer": 1
+    },
+    {
+      "id": "3596",
+      "name": "智易",
+      "totalNet": 102,
+      "foreign": 100,
+      "trust": 1,
+      "dealer": 1
+    }
+  ],
+  "foreignSellTrustBuy": [
+    {
+      "id": "2887",
+      "name": "台新新光金",
+      "foreignTotal": -21199,
+      "recentTrustNet": 12970
+    },
+    {
+      "id": "5457",
+      "name": "宣德",
+      "foreignTotal": -467,
+      "recentTrustNet": 529
+    },
+    {
+      "id": "1727",
+      "name": "中華化",
+      "foreignTotal": -267,
+      "recentTrustNet": 450
+    },
+    {
+      "id": "8099",
+      "name": "大世科",
+      "foreignTotal": -1899,
+      "recentTrustNet": 449
+    },
+    {
+      "id": "6409",
+      "name": "旭隼",
+      "foreignTotal": -211,
+      "recentTrustNet": 312
+    },
+    {
+      "id": "2885",
+      "name": "元大金",
+      "foreignTotal": -7584,
+      "recentTrustNet": 178
+    },
+    {
+      "id": "2451",
+      "name": "創見",
+      "foreignTotal": -699,
+      "recentTrustNet": 78
+    }
+  ],
+  "higherLows": [
+    {
+      "id": "2313",
+      "name": "華通",
+      "low1": 152.5,
+      "low2": 153,
+      "lowRise": 0.3,
+      "latestClose": 224,
+      "daysFromLow": 9
+    },
+    {
+      "id": "6456",
+      "name": "GIS-KY",
+      "low1": 60.4,
+      "low2": 61.9,
+      "lowRise": 2.5,
+      "latestClose": 63.6,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3105",
+      "name": "穩懋",
+      "low1": 404.5,
+      "low2": 526,
+      "lowRise": 30,
+      "latestClose": 578,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4958",
+      "name": "臻鼎-KY",
+      "low1": 328.5,
+      "low2": 346.5,
+      "lowRise": 5.5,
+      "latestClose": 366,
+      "daysFromLow": 7
+    },
+    {
+      "id": "4526",
+      "name": "東台",
+      "low1": 32.1,
+      "low2": 37.4,
+      "lowRise": 16.5,
+      "latestClose": 38.1,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6213",
+      "name": "聯茂",
+      "low1": 390,
+      "low2": 416,
+      "lowRise": 6.7,
+      "latestClose": 514,
+      "daysFromLow": 7
+    },
+    {
+      "id": "2312",
+      "name": "金寶",
+      "low1": 21.25,
+      "low2": 24.3,
+      "lowRise": 14.4,
+      "latestClose": 24.35,
+      "daysFromLow": 4
+    },
+    {
+      "id": "2353",
+      "name": "宏碁",
+      "low1": 27.75,
+      "low2": 27.8,
+      "lowRise": 0.2,
+      "latestClose": 28.15,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2609",
+      "name": "陽明",
+      "low1": 55.4,
+      "low2": 56.7,
+      "lowRise": 2.3,
+      "latestClose": 58.1,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2615",
+      "name": "萬海",
+      "low1": 97,
+      "low2": 100.5,
+      "lowRise": 3.6,
+      "latestClose": 102.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2027",
+      "name": "大成鋼",
+      "low1": 45.8,
+      "low2": 46.25,
+      "lowRise": 1,
+      "latestClose": 46.95,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2603",
+      "name": "長榮",
+      "low1": 249,
+      "low2": 254,
+      "lowRise": 2,
+      "latestClose": 259.5,
+      "daysFromLow": 5
+    },
+    {
+      "id": "00662",
+      "name": "富邦NASDAQ",
+      "low1": 21.84,
+      "low2": 21.86,
+      "lowRise": 0.1,
+      "latestClose": 22.49,
+      "daysFromLow": 9
+    },
+    {
+      "id": "9933",
+      "name": "中鼎",
+      "low1": 58.6,
+      "low2": 59.4,
+      "lowRise": 1.4,
+      "latestClose": 60,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3264",
+      "name": "欣銓",
+      "low1": 153,
+      "low2": 157,
+      "lowRise": 2.6,
+      "latestClose": 158,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2367",
+      "name": "燿華",
+      "low1": 29.7,
+      "low2": 30.9,
+      "lowRise": 4,
+      "latestClose": 39.7,
+      "daysFromLow": 9
+    },
+    {
+      "id": "1528",
+      "name": "恩德",
+      "low1": 19.8,
+      "low2": 20,
+      "lowRise": 1,
+      "latestClose": 20.7,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4720",
+      "name": "德淵",
+      "low1": 20.9,
+      "low2": 21.4,
+      "lowRise": 2.4,
+      "latestClose": 21.6,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2471",
+      "name": "資通",
+      "low1": 59.2,
+      "low2": 64,
+      "lowRise": 8.1,
+      "latestClose": 73.9,
+      "daysFromLow": 7
+    },
+    {
+      "id": "5876",
+      "name": "上海商銀",
+      "low1": 49.75,
+      "low2": 49.95,
+      "lowRise": 0.4,
+      "latestClose": 50.6,
+      "daysFromLow": 5
+    },
+    {
+      "id": "3605",
+      "name": "宏致",
+      "low1": 86.2,
+      "low2": 89.9,
+      "lowRise": 4.3,
+      "latestClose": 111.5,
+      "daysFromLow": 7
+    },
+    {
+      "id": "3035",
+      "name": "智原",
+      "low1": 166.5,
+      "low2": 174.5,
+      "lowRise": 4.8,
+      "latestClose": 178,
+      "daysFromLow": 4
+    },
+    {
+      "id": "6199",
+      "name": "天品",
+      "low1": 169.5,
+      "low2": 172.5,
+      "lowRise": 1.8,
+      "latestClose": 181,
+      "daysFromLow": 9
+    },
+    {
+      "id": "6173",
+      "name": "信昌電",
+      "low1": 137,
+      "low2": 143.5,
+      "lowRise": 4.7,
+      "latestClose": 159.5,
+      "daysFromLow": 7
+    },
+    {
+      "id": "1416",
+      "name": "廣豐",
+      "low1": 14.7,
+      "low2": 17,
+      "lowRise": 15.6,
+      "latestClose": 17.2,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6112",
+      "name": "邁達特",
+      "low1": 42.15,
+      "low2": 48.3,
+      "lowRise": 14.6,
+      "latestClose": 48.65,
+      "daysFromLow": 4
+    },
+    {
+      "id": "4903",
+      "name": "聯光通",
+      "low1": 40.3,
+      "low2": 41.3,
+      "lowRise": 2.5,
+      "latestClose": 45.4,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2464",
+      "name": "盟立",
+      "low1": 135,
+      "low2": 168,
+      "lowRise": 24.4,
+      "latestClose": 168.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2484",
+      "name": "希華",
+      "low1": 44.8,
+      "low2": 56.2,
+      "lowRise": 25.4,
+      "latestClose": 59.7,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2328",
+      "name": "廣宇",
+      "low1": 39.7,
+      "low2": 41.75,
+      "lowRise": 5.2,
+      "latestClose": 42.2,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6221",
+      "name": "晉泰",
+      "low1": 30.3,
+      "low2": 37.6,
+      "lowRise": 24.1,
+      "latestClose": 37.65,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2332",
+      "name": "友訊",
+      "low1": 16.05,
+      "low2": 16.7,
+      "lowRise": 4,
+      "latestClose": 17.55,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6919",
+      "name": "康霈*",
+      "low1": 64.6,
+      "low2": 69,
+      "lowRise": 6.8,
+      "latestClose": 75.9,
+      "daysFromLow": 1
+    },
+    {
+      "id": "1711",
+      "name": "永光",
+      "low1": 32.1,
+      "low2": 32.8,
+      "lowRise": 2.2,
+      "latestClose": 33.55,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6282",
+      "name": "康舒",
+      "low1": 29.5,
+      "low2": 33.8,
+      "lowRise": 14.6,
+      "latestClose": 34.05,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6152",
+      "name": "百一",
+      "low1": 13.8,
+      "low2": 17.55,
+      "lowRise": 27.2,
+      "latestClose": 18.4,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2406",
+      "name": "國碩",
+      "low1": 22.75,
+      "low2": 24.55,
+      "lowRise": 7.9,
+      "latestClose": 24.85,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4906",
+      "name": "正文",
+      "low1": 27.45,
+      "low2": 29.75,
+      "lowRise": 8.4,
+      "latestClose": 30.95,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4919",
+      "name": "新唐",
+      "low1": 88,
+      "low2": 94.6,
+      "lowRise": 7.5,
+      "latestClose": 103,
+      "daysFromLow": 4
+    },
+    {
+      "id": "4979",
+      "name": "華星光",
+      "low1": 304,
+      "low2": 313.5,
+      "lowRise": 3.1,
+      "latestClose": 315,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6834",
+      "name": "天二科技",
+      "low1": 80,
+      "low2": 95.1,
+      "lowRise": 18.9,
+      "latestClose": 97.5,
+      "daysFromLow": 4
+    },
+    {
+      "id": "3149",
+      "name": "正達",
+      "low1": 52.3,
+      "low2": 54,
+      "lowRise": 3.3,
+      "latestClose": 59.5,
+      "daysFromLow": 7
+    },
+    {
+      "id": "6949",
+      "name": "沛爾*-創",
+      "low1": 32.4,
+      "low2": 36.8,
+      "lowRise": 13.6,
+      "latestClose": 38.75,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4533",
+      "name": "協易機",
+      "low1": 23.55,
+      "low2": 30.7,
+      "lowRise": 30.4,
+      "latestClose": 32.8,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2485",
+      "name": "兆赫",
+      "low1": 23.9,
+      "low2": 36.35,
+      "lowRise": 52.1,
+      "latestClose": 37,
+      "daysFromLow": 2
+    },
+    {
+      "id": "3029",
+      "name": "零壹",
+      "low1": 110,
+      "low2": 131,
+      "lowRise": 19.1,
+      "latestClose": 151.5,
+      "daysFromLow": 4
+    },
+    {
+      "id": "6244",
+      "name": "茂迪",
+      "low1": 15.85,
+      "low2": 17.1,
+      "lowRise": 7.9,
+      "latestClose": 17.7,
+      "daysFromLow": 1
+    },
+    {
+      "id": "00951",
+      "name": "台新日本半導體",
+      "low1": 9.5,
+      "low2": 11.04,
+      "lowRise": 16.2,
+      "latestClose": 11.28,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6140",
+      "name": "訊達",
+      "low1": 30.15,
+      "low2": 36.6,
+      "lowRise": 21.4,
+      "latestClose": 41.5,
+      "daysFromLow": 2
+    },
+    {
+      "id": "6925",
+      "name": "意藍",
+      "low1": 92.1,
+      "low2": 110.5,
+      "lowRise": 20,
+      "latestClose": 115,
+      "daysFromLow": 7
+    },
+    {
+      "id": "6179",
+      "name": "亞通",
+      "low1": 26.4,
+      "low2": 27.75,
+      "lowRise": 5.1,
+      "latestClose": 29.55,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2383",
+      "name": "台光電",
+      "low1": 3355,
+      "low2": 3605,
+      "lowRise": 7.5,
+      "latestClose": 3980,
+      "daysFromLow": 7
+    },
+    {
+      "id": "2354",
+      "name": "鴻準",
+      "low1": 44.8,
+      "low2": 46.05,
+      "lowRise": 2.8,
+      "latestClose": 46.6,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3704",
+      "name": "合勤控",
+      "low1": 33,
+      "low2": 34.7,
+      "lowRise": 5.2,
+      "latestClose": 40.5,
+      "daysFromLow": 4
+    },
+    {
+      "id": "2498",
+      "name": "宏達電",
+      "low1": 31.8,
+      "low2": 33.85,
+      "lowRise": 6.4,
+      "latestClose": 34.7,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2515",
+      "name": "中工",
+      "low1": 9.38,
+      "low2": 9.71,
+      "lowRise": 3.5,
+      "latestClose": 9.74,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2049",
+      "name": "上銀",
+      "low1": 297.5,
+      "low2": 302.5,
+      "lowRise": 1.7,
+      "latestClose": 311.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6163",
+      "name": "華電網",
+      "low1": 36.5,
+      "low2": 37.6,
+      "lowRise": 3,
+      "latestClose": 38.15,
+      "daysFromLow": 1
+    },
+    {
+      "id": "5457",
+      "name": "宣德",
+      "low1": 25.85,
+      "low2": 29.75,
+      "lowRise": 15.1,
+      "latestClose": 30.8,
+      "daysFromLow": 5
+    },
+    {
+      "id": "4566",
+      "name": "時碩工業",
+      "low1": 56.5,
+      "low2": 64.1,
+      "lowRise": 13.5,
+      "latestClose": 65.6,
+      "daysFromLow": 4
+    },
+    {
+      "id": "5904",
+      "name": "寶雅*",
+      "low1": 68.7,
+      "low2": 69.3,
+      "lowRise": 0.9,
+      "latestClose": 69.4,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3532",
+      "name": "台勝科",
+      "low1": 176,
+      "low2": 182.5,
+      "lowRise": 3.7,
+      "latestClose": 184.5,
+      "daysFromLow": 7
+    },
+    {
+      "id": "00954",
+      "name": "中信日本半導體",
+      "low1": 11.94,
+      "low2": 13.99,
+      "lowRise": 17.2,
+      "latestClose": 14.21,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2379",
+      "name": "瑞昱",
+      "low1": 666,
+      "low2": 692,
+      "lowRise": 3.9,
+      "latestClose": 724,
+      "daysFromLow": 1
+    },
+    {
+      "id": "8996",
+      "name": "高力",
+      "low1": 921,
+      "low2": 1190,
+      "lowRise": 29.2,
+      "latestClose": 1205,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2855",
+      "name": "統一證",
+      "low1": 43.7,
+      "low2": 44.4,
+      "lowRise": 1.6,
+      "latestClose": 48.2,
+      "daysFromLow": 7
+    },
+    {
+      "id": "00646",
+      "name": "元大S&P500",
+      "low1": 73.45,
+      "low2": 74.25,
+      "lowRise": 1.1,
+      "latestClose": 75.4,
+      "daysFromLow": 9
+    },
+    {
+      "id": "2820",
+      "name": "華票",
+      "low1": 15.7,
+      "low2": 15.8,
+      "lowRise": 0.6,
+      "latestClose": 15.9,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3661",
+      "name": "世芯-KY",
+      "low1": 3930,
+      "low2": 4085,
+      "lowRise": 3.9,
+      "latestClose": 4150,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6446",
+      "name": "藥華藥",
+      "low1": 1235,
+      "low2": 1240,
+      "lowRise": 0.4,
+      "latestClose": 1315,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2402",
+      "name": "毅嘉",
+      "low1": 39.8,
+      "low2": 41.45,
+      "lowRise": 4.1,
+      "latestClose": 42.3,
+      "daysFromLow": 1
+    },
+    {
+      "id": "8099",
+      "name": "大世科",
+      "low1": 133.5,
+      "low2": 187.5,
+      "lowRise": 40.4,
+      "latestClose": 200.5,
+      "daysFromLow": 2
+    },
+    {
+      "id": "5490",
+      "name": "同亨",
+      "low1": 23.5,
+      "low2": 24.95,
+      "lowRise": 6.2,
+      "latestClose": 36.4,
+      "daysFromLow": 9
+    },
+    {
+      "id": "2851",
+      "name": "中再保",
+      "low1": 41.05,
+      "low2": 41.2,
+      "lowRise": 0.4,
+      "latestClose": 42.05,
+      "daysFromLow": 4
+    },
+    {
+      "id": "1310",
+      "name": "台苯",
+      "low1": 7.04,
+      "low2": 7.14,
+      "lowRise": 1.4,
+      "latestClose": 7.25,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3443",
+      "name": "創意",
+      "low1": 5070,
+      "low2": 5090,
+      "lowRise": 0.4,
+      "latestClose": 6390,
+      "daysFromLow": 7
+    },
+    {
+      "id": "7765",
+      "name": "中華資安",
+      "low1": 291.5,
+      "low2": 335.5,
+      "lowRise": 15.1,
+      "latestClose": 366,
+      "daysFromLow": 4
+    },
+    {
+      "id": "1476",
+      "name": "儒鴻",
+      "low1": 359,
+      "low2": 365,
+      "lowRise": 1.7,
+      "latestClose": 401.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3287",
+      "name": "廣寰科",
+      "low1": 38.6,
+      "low2": 40.15,
+      "lowRise": 4,
+      "latestClose": 41.8,
+      "daysFromLow": 1
+    },
+    {
+      "id": "8926",
+      "name": "台汽電",
+      "low1": 46.25,
+      "low2": 46.85,
+      "lowRise": 1.3,
+      "latestClose": 47.35,
+      "daysFromLow": 1
+    },
+    {
+      "id": "5521",
+      "name": "工信",
+      "low1": 10.6,
+      "low2": 11.15,
+      "lowRise": 5.2,
+      "latestClose": 11.75,
+      "daysFromLow": 7
+    },
+    {
+      "id": "3685",
+      "name": "元創精密",
+      "low1": 25.3,
+      "low2": 30.15,
+      "lowRise": 19.2,
+      "latestClose": 33.9,
+      "daysFromLow": 5
+    },
+    {
+      "id": "4576",
+      "name": "大銀微系統",
+      "low1": 174,
+      "low2": 224.5,
+      "lowRise": 29,
+      "latestClose": 232.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "1229",
+      "name": "聯華",
+      "low1": 39.85,
+      "low2": 40.05,
+      "lowRise": 0.5,
+      "latestClose": 41.25,
+      "daysFromLow": 3
+    },
+    {
+      "id": "1808",
+      "name": "潤隆",
+      "low1": 33.35,
+      "low2": 39.7,
+      "lowRise": 19,
+      "latestClose": 43.65,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6150",
+      "name": "撼訊",
+      "low1": 62,
+      "low2": 77.6,
+      "lowRise": 25.2,
+      "latestClose": 83.7,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3234",
+      "name": "光環",
+      "low1": 100,
+      "low2": 125,
+      "lowRise": 25,
+      "latestClose": 131,
+      "daysFromLow": 1
+    },
+    {
+      "id": "8070",
+      "name": "長華*",
+      "low1": 42.55,
+      "low2": 45.9,
+      "lowRise": 7.9,
+      "latestClose": 46.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6609",
+      "name": "瀧澤科",
+      "low1": 36.95,
+      "low2": 42.2,
+      "lowRise": 14.2,
+      "latestClose": 44.05,
+      "daysFromLow": 1
+    },
+    {
+      "id": "1477",
+      "name": "聚陽",
+      "low1": 223,
+      "low2": 249.5,
+      "lowRise": 11.9,
+      "latestClose": 274,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4540",
+      "name": "全球傳動",
+      "low1": 43.75,
+      "low2": 51.5,
+      "lowRise": 17.7,
+      "latestClose": 53.3,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6218",
+      "name": "豪勉",
+      "low1": 30.35,
+      "low2": 33.35,
+      "lowRise": 9.9,
+      "latestClose": 35.1,
+      "daysFromLow": 4
+    },
+    {
+      "id": "2504",
+      "name": "國產",
+      "low1": 31.2,
+      "low2": 31.4,
+      "lowRise": 0.6,
+      "latestClose": 31.65,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2501",
+      "name": "國建",
+      "low1": 21.25,
+      "low2": 21.45,
+      "lowRise": 0.9,
+      "latestClose": 22.35,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6533",
+      "name": "晶心科",
+      "low1": 201,
+      "low2": 219,
+      "lowRise": 9,
+      "latestClose": 232,
+      "daysFromLow": 4
+    },
+    {
+      "id": "1708",
+      "name": "東鹼",
+      "low1": 45,
+      "low2": 45.5,
+      "lowRise": 1.1,
+      "latestClose": 46.15,
+      "daysFromLow": 4
+    },
+    {
+      "id": "2359",
+      "name": "所羅門",
+      "low1": 75.1,
+      "low2": 88.4,
+      "lowRise": 17.7,
+      "latestClose": 95.3,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2637",
+      "name": "慧洋-KY",
+      "low1": 89.3,
+      "low2": 90.8,
+      "lowRise": 1.7,
+      "latestClose": 91.3,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4577",
+      "name": "達航科技",
+      "low1": 64.5,
+      "low2": 92.4,
+      "lowRise": 43.3,
+      "latestClose": 94,
+      "daysFromLow": 1
+    },
+    {
+      "id": "00924",
+      "name": "復華S&P500成長",
+      "low1": 30.06,
+      "low2": 30.36,
+      "lowRise": 1,
+      "latestClose": 30.75,
+      "daysFromLow": 9
+    },
+    {
+      "id": "8050",
+      "name": "廣積",
+      "low1": 50.3,
+      "low2": 52.1,
+      "lowRise": 3.6,
+      "latestClose": 57.1,
+      "daysFromLow": 1
+    },
+    {
+      "id": "9958",
+      "name": "世紀鋼",
+      "low1": 53.7,
+      "low2": 54.8,
+      "lowRise": 2,
+      "latestClose": 55.1,
+      "daysFromLow": 1
+    },
+    {
+      "id": "7767",
+      "name": "仁大資訊",
+      "low1": 50.7,
+      "low2": 56.7,
+      "lowRise": 11.8,
+      "latestClose": 61,
+      "daysFromLow": 8
+    },
+    {
+      "id": "00965",
+      "name": "元大航太防衛科技",
+      "low1": 20.72,
+      "low2": 21.14,
+      "lowRise": 2,
+      "latestClose": 23.28,
+      "daysFromLow": 9
+    },
+    {
+      "id": "2913",
+      "name": "農林",
+      "low1": 8.91,
+      "low2": 9.03,
+      "lowRise": 1.3,
+      "latestClose": 9.13,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3221",
+      "name": "台嘉碩",
+      "low1": 29.8,
+      "low2": 37.75,
+      "lowRise": 26.7,
+      "latestClose": 41.15,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3293",
+      "name": "鈊象",
+      "low1": 781,
+      "low2": 801,
+      "lowRise": 2.6,
+      "latestClose": 817,
+      "daysFromLow": 2
+    },
+    {
+      "id": "3518",
+      "name": "柏騰",
+      "low1": 25.45,
+      "low2": 26.55,
+      "lowRise": 4.3,
+      "latestClose": 31.5,
+      "daysFromLow": 7
+    },
+    {
+      "id": "00963",
+      "name": "中信全球高股息",
+      "low1": 11.94,
+      "low2": 12.24,
+      "lowRise": 2.5,
+      "latestClose": 12.25,
+      "daysFromLow": 2
+    },
+    {
+      "id": "2006",
+      "name": "東和鋼鐵",
+      "low1": 83.7,
+      "low2": 84,
+      "lowRise": 0.4,
+      "latestClose": 84.7,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3703",
+      "name": "欣陸",
+      "low1": 20.85,
+      "low2": 21.1,
+      "lowRise": 1.2,
+      "latestClose": 21.9,
+      "daysFromLow": 1
+    },
+    {
+      "id": "1316",
+      "name": "上曜",
+      "low1": 8.12,
+      "low2": 8.27,
+      "lowRise": 1.8,
+      "latestClose": 8.41,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2543",
+      "name": "皇昌",
+      "low1": 24.75,
+      "low2": 25.1,
+      "lowRise": 1.4,
+      "latestClose": 25.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "9914",
+      "name": "美利達",
+      "low1": 56.2,
+      "low2": 56.9,
+      "lowRise": 1.2,
+      "latestClose": 58.1,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3147",
+      "name": "大綜",
+      "low1": 256.5,
+      "low2": 284,
+      "lowRise": 10.7,
+      "latestClose": 291,
+      "daysFromLow": 4
+    },
+    {
+      "id": "00752",
+      "name": "中信中國50",
+      "low1": 20.18,
+      "low2": 20.21,
+      "lowRise": 0.1,
+      "latestClose": 20.59,
+      "daysFromLow": 2
+    },
+    {
+      "id": "6901",
+      "name": "鑽石投資",
+      "low1": 11.9,
+      "low2": 12.75,
+      "lowRise": 7.1,
+      "latestClose": 13.15,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3379",
+      "name": "彬台",
+      "low1": 23.25,
+      "low2": 29.25,
+      "lowRise": 25.8,
+      "latestClose": 29.65,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4174",
+      "name": "浩鼎",
+      "low1": 0,
+      "low2": 64.8,
+      "lowRise": null,
+      "latestClose": 82.4,
+      "daysFromLow": 4
+    },
+    {
+      "id": "6214",
+      "name": "精誠",
+      "low1": 169,
+      "low2": 170.5,
+      "lowRise": 0.9,
+      "latestClose": 181,
+      "daysFromLow": 7
+    },
+    {
+      "id": "8027",
+      "name": "鈦昇",
+      "low1": 107.5,
+      "low2": 110,
+      "lowRise": 2.3,
+      "latestClose": 117,
+      "daysFromLow": 1
+    },
+    {
+      "id": "1309",
+      "name": "台達化",
+      "low1": 9.75,
+      "low2": 9.98,
+      "lowRise": 2.4,
+      "latestClose": 10.35,
+      "daysFromLow": 1
+    },
+    {
+      "id": "00897",
+      "name": "富邦基因免疫生技",
+      "low1": 14,
+      "low2": 14.18,
+      "lowRise": 1.3,
+      "latestClose": 14.35,
+      "daysFromLow": 2
+    },
+    {
+      "id": "6526",
+      "name": "達發",
+      "low1": 646,
+      "low2": 726,
+      "lowRise": 12.4,
+      "latestClose": 730,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6690",
+      "name": "安碁資訊",
+      "low1": 181.5,
+      "low2": 192,
+      "lowRise": 5.8,
+      "latestClose": 295,
+      "daysFromLow": 7
+    },
+    {
+      "id": "2548",
+      "name": "華固",
+      "low1": 89.8,
+      "low2": 97.7,
+      "lowRise": 8.8,
+      "latestClose": 99.1,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3162",
+      "name": "精確",
+      "low1": 55.3,
+      "low2": 56.8,
+      "lowRise": 2.7,
+      "latestClose": 59,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2069",
+      "name": "運錩",
+      "low1": 21.5,
+      "low2": 22.55,
+      "lowRise": 4.9,
+      "latestClose": 23,
+      "daysFromLow": 1
+    },
+    {
+      "id": "00757",
+      "name": "統一FANG+",
+      "low1": 123.75,
+      "low2": 126.3,
+      "lowRise": 2.1,
+      "latestClose": 127.55,
+      "daysFromLow": 1
+    },
+    {
+      "id": "9939",
+      "name": "宏全",
+      "low1": 113,
+      "low2": 118,
+      "lowRise": 4.4,
+      "latestClose": 122,
+      "daysFromLow": 8
+    },
+    {
+      "id": "00943",
+      "name": "兆豐電子高息等權",
+      "low1": 17.62,
+      "low2": 17.68,
+      "lowRise": 0.3,
+      "latestClose": 17.94,
+      "daysFromLow": 1
+    },
+    {
+      "id": "1227",
+      "name": "佳格",
+      "low1": 23.1,
+      "low2": 23.3,
+      "lowRise": 0.9,
+      "latestClose": 23.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "7731",
+      "name": "火星生技*",
+      "low1": 3.85,
+      "low2": 3.89,
+      "lowRise": 1,
+      "latestClose": 3.91,
+      "daysFromLow": 4
+    },
+    {
+      "id": "2547",
+      "name": "日勝生",
+      "low1": 8.96,
+      "low2": 9,
+      "lowRise": 0.4,
+      "latestClose": 9.22,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3529",
+      "name": "力旺",
+      "low1": 1865,
+      "low2": 2170,
+      "lowRise": 16.4,
+      "latestClose": 2950,
+      "daysFromLow": 4
+    },
+    {
+      "id": "6416",
+      "name": "瑞祺電通",
+      "low1": 115,
+      "low2": 123.5,
+      "lowRise": 7.4,
+      "latestClose": 125.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "4961",
+      "name": "天鈺",
+      "low1": 163,
+      "low2": 175,
+      "lowRise": 7.4,
+      "latestClose": 182,
+      "daysFromLow": 1
+    },
+    {
+      "id": "1810",
+      "name": "和成",
+      "low1": 17.95,
+      "low2": 18.05,
+      "lowRise": 0.6,
+      "latestClose": 18.65,
+      "daysFromLow": 1
+    },
+    {
+      "id": "5465",
+      "name": "富驊",
+      "low1": 25.55,
+      "low2": 26.45,
+      "lowRise": 3.5,
+      "latestClose": 28.05,
+      "daysFromLow": 1
+    },
+    {
+      "id": "9103",
+      "name": "美德醫療-DR",
+      "low1": 4.52,
+      "low2": 4.55,
+      "lowRise": 0.7,
+      "latestClose": 4.64,
+      "daysFromLow": 7
+    },
+    {
+      "id": "6509",
+      "name": "聚和",
+      "low1": 40,
+      "low2": 40.05,
+      "lowRise": 0.1,
+      "latestClose": 40.35,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6412",
+      "name": "群電",
+      "low1": 50.6,
+      "low2": 51.3,
+      "lowRise": 1.4,
+      "latestClose": 52.6,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3051",
+      "name": "力特",
+      "low1": 16.6,
+      "low2": 17,
+      "lowRise": 2.4,
+      "latestClose": 22.4,
+      "daysFromLow": 4
+    },
+    {
+      "id": "8054",
+      "name": "安國",
+      "low1": 55.6,
+      "low2": 60.4,
+      "lowRise": 8.6,
+      "latestClose": 62.9,
+      "daysFromLow": 4
+    },
+    {
+      "id": "3047",
+      "name": "訊舟",
+      "low1": 11.3,
+      "low2": 11.7,
+      "lowRise": 3.5,
+      "latestClose": 12.15,
+      "daysFromLow": 1
+    },
+    {
+      "id": "2641",
+      "name": "正德",
+      "low1": 14.8,
+      "low2": 15.15,
+      "lowRise": 2.4,
+      "latestClose": 15.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6873",
+      "name": "泓德能源",
+      "low1": 38.95,
+      "low2": 39.6,
+      "lowRise": 1.7,
+      "latestClose": 39.8,
+      "daysFromLow": 1
+    },
+    {
+      "id": "6166",
+      "name": "凌華",
+      "low1": 91.1,
+      "low2": 93.6,
+      "lowRise": 2.7,
+      "latestClose": 102.5,
+      "daysFromLow": 1
+    },
+    {
+      "id": "5522",
+      "name": "遠雄",
+      "low1": 61.5,
+      "low2": 62.5,
+      "lowRise": 1.6,
+      "latestClose": 62.6,
+      "daysFromLow": 5
+    },
+    {
+      "id": "1595",
+      "name": "川寶",
+      "low1": 45,
+      "low2": 54.3,
+      "lowRise": 20.7,
+      "latestClose": 56,
+      "daysFromLow": 1
+    },
+    {
+      "id": "3022",
+      "name": "威強電",
+      "low1": 68.1,
+      "low2": 73.3,
+      "lowRise": 7.6,
+      "latestClose": 80.6,
+      "daysFromLow": 1
+    }
+  ]
+}
