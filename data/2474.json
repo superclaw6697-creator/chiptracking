@@ -1,7 +1,7 @@
 {
   "stockId": "2474",
   "startDate": "2026-04-14",
-  "endDate": "2026-12-14",
+  "endDate": "2026-12-15",
   "prices": [
     {
       "date": "2026-04-14",
@@ -1338,6 +1338,14 @@
       "low": 199.5,
       "close": 200.5,
       "volume": 913592
+    },
+    {
+      "date": "2026-12-15",
+      "open": 198.5,
+      "high": 203,
+      "low": 198.5,
+      "close": 202.5,
+      "volume": 1453986
     }
   ],
   "chips": [
@@ -13974,6 +13982,82 @@
           "sell": 1,
           "sell_avg": 200.5,
           "net": -1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "foreign_buy": 372,
+      "foreign_buy_avg": 201.24,
+      "foreign_sell": 207,
+      "foreign_sell_avg": 200.75,
+      "foreign_net": 165,
+      "top_foreign": [
+        {
+          "name": "台灣摩根",
+          "buy": 92,
+          "buy_avg": 201.12,
+          "sell": 19,
+          "sell_avg": 200.84,
+          "net": 73
+        },
+        {
+          "name": "摩根大通",
+          "buy": 146,
+          "buy_avg": 201.51,
+          "sell": 85,
+          "sell_avg": 200.36,
+          "net": 61
+        },
+        {
+          "name": "瑞銀",
+          "buy": 45,
+          "buy_avg": 200.27,
+          "sell": 8,
+          "sell_avg": 200.25,
+          "net": 37
+        },
+        {
+          "name": "美商高盛",
+          "buy": 74,
+          "buy_avg": 201.62,
+          "sell": 42,
+          "sell_avg": 201.45,
+          "net": 32
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "美林",
+          "buy": 3,
+          "buy_avg": 199.67,
+          "sell": 25,
+          "sell_avg": 200.4,
+          "net": -22
+        },
+        {
+          "name": "花旗環球",
+          "buy": 12,
+          "buy_avg": 200.63,
+          "sell": 22,
+          "sell_avg": 201.43,
+          "net": -10
+        },
+        {
+          "name": "港商野村",
+          "buy": 0,
+          "buy_avg": 0,
+          "sell": 3,
+          "sell_avg": 201.87,
+          "net": -3
+        },
+        {
+          "name": "群益高盛",
+          "buy": 0,
+          "buy_avg": 0,
+          "sell": 3,
+          "sell_avg": 200.01,
+          "net": -3
         }
       ]
     }
