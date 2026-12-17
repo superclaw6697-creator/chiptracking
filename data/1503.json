@@ -1,7 +1,7 @@
 {
   "stockId": "1503",
   "startDate": "2026-04-29",
-  "endDate": "2026-12-16",
+  "endDate": "2026-12-17",
   "prices": [
     {
       "date": "2026-04-29",
@@ -1266,6 +1266,14 @@
       "low": 150,
       "close": 160.5,
       "volume": 1232334
+    },
+    {
+      "date": "2026-12-17",
+      "open": 164.5,
+      "high": 168,
+      "low": 163,
+      "close": 164,
+      "volume": 850700
     }
   ],
   "chips": [
@@ -11964,6 +11972,81 @@
           "net": -2
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "foreign_buy": 413,
+      "foreign_buy_avg": 164.83,
+      "foreign_sell": 88,
+      "foreign_sell_avg": 165.79,
+      "foreign_net": 325,
+      "top_foreign": [
+        {
+          "name": "台灣摩根",
+          "buy": 147,
+          "buy_avg": 165.1,
+          "sell": 10,
+          "sell_avg": 166.45,
+          "net": 137
+        },
+        {
+          "name": "美商高盛",
+          "buy": 95,
+          "buy_avg": 164.69,
+          "sell": 29,
+          "sell_avg": 166.29,
+          "net": 66
+        },
+        {
+          "name": "瑞銀",
+          "buy": 61,
+          "buy_avg": 164.27,
+          "sell": 16,
+          "sell_avg": 165.49,
+          "net": 45
+        },
+        {
+          "name": "摩根大通",
+          "buy": 50,
+          "buy_avg": 164.87,
+          "sell": 13,
+          "sell_avg": 165.23,
+          "net": 37
+        },
+        {
+          "name": "港商野村",
+          "buy": 19,
+          "buy_avg": 166.11,
+          "sell": 5,
+          "sell_avg": 167.3,
+          "net": 14
+        },
+        {
+          "name": "港麥格理",
+          "buy": 12,
+          "buy_avg": 164,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 12
+        },
+        {
+          "name": "花旗環球",
+          "buy": 10,
+          "buy_avg": 164,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 10
+        },
+        {
+          "name": "美林",
+          "buy": 18,
+          "buy_avg": 164.72,
+          "sell": 15,
+          "sell_avg": 164.7,
+          "net": 3
+        }
+      ],
+      "top_foreign_sellers": []
     }
   ]
 }
