@@ -1,7 +1,7 @@
 {
   "stockId": "1514",
   "startDate": "2026-04-29",
-  "endDate": "2026-12-21",
+  "endDate": "2026-12-22",
   "prices": [
     {
       "date": "2026-04-29",
@@ -1290,6 +1290,14 @@
       "low": 75,
       "close": 77.2,
       "volume": 642784
+    },
+    {
+      "date": "2026-12-22",
+      "open": 77.2,
+      "high": 78.3,
+      "low": 76,
+      "close": 76.5,
+      "volume": 687564
     }
   ],
   "chips": [
@@ -11660,6 +11668,74 @@
           "sell": 1,
           "sell_avg": 76.5,
           "net": -1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_buy": 250,
+      "foreign_buy_avg": 76.99,
+      "foreign_sell": 269,
+      "foreign_sell_avg": 77.06,
+      "foreign_net": -18,
+      "top_foreign": [
+        {
+          "name": "台灣摩根",
+          "buy": 103,
+          "buy_avg": 76.98,
+          "sell": 43,
+          "sell_avg": 77.2,
+          "net": 60
+        },
+        {
+          "name": "瑞銀",
+          "buy": 37,
+          "buy_avg": 76.58,
+          "sell": 4,
+          "sell_avg": 77.42,
+          "net": 33
+        },
+        {
+          "name": "美商高盛",
+          "buy": 59,
+          "buy_avg": 77.32,
+          "sell": 38,
+          "sell_avg": 77.34,
+          "net": 21
+        },
+        {
+          "name": "花旗環球",
+          "buy": 4,
+          "buy_avg": 76.85,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 4
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "摩根大通",
+          "buy": 19,
+          "buy_avg": 77.07,
+          "sell": 112,
+          "sell_avg": 76.87,
+          "net": -93
+        },
+        {
+          "name": "美林",
+          "buy": 24,
+          "buy_avg": 76.91,
+          "sell": 58,
+          "sell_avg": 77.14,
+          "net": -34
+        },
+        {
+          "name": "港商野村",
+          "buy": 4,
+          "buy_avg": 76.8,
+          "sell": 13,
+          "sell_avg": 76.92,
+          "net": -9
         }
       ]
     }

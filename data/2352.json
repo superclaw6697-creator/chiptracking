@@ -1,7 +1,7 @@
 {
   "stockId": "2352",
   "startDate": "2026-05-21",
-  "endDate": "2026-12-21",
+  "endDate": "2026-12-22",
   "prices": [
     {
       "date": "2026-05-21",
@@ -1170,6 +1170,14 @@
       "low": 27.3,
       "close": 28.3,
       "volume": 7489379
+    },
+    {
+      "date": "2026-12-22",
+      "open": 28.25,
+      "high": 28.7,
+      "low": 27.9,
+      "close": 28.35,
+      "volume": 3806628
     }
   ],
   "chips": [
@@ -11691,6 +11699,73 @@
           "net": -3
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_buy": 2138,
+      "foreign_buy_avg": 28.35,
+      "foreign_sell": 517,
+      "foreign_sell_avg": 28.35,
+      "foreign_net": 1621,
+      "top_foreign": [
+        {
+          "name": "台灣摩根",
+          "buy": 694,
+          "buy_avg": 28.34,
+          "sell": 98,
+          "sell_avg": 28.4,
+          "net": 596
+        },
+        {
+          "name": "美林",
+          "buy": 455,
+          "buy_avg": 28.36,
+          "sell": 26,
+          "sell_avg": 28.33,
+          "net": 429
+        },
+        {
+          "name": "美商高盛",
+          "buy": 546,
+          "buy_avg": 28.36,
+          "sell": 245,
+          "sell_avg": 28.35,
+          "net": 301
+        },
+        {
+          "name": "摩根大通",
+          "buy": 180,
+          "buy_avg": 28.4,
+          "sell": 38,
+          "sell_avg": 28.28,
+          "net": 142
+        },
+        {
+          "name": "瑞銀",
+          "buy": 233,
+          "buy_avg": 28.32,
+          "sell": 110,
+          "sell_avg": 28.35,
+          "net": 123
+        },
+        {
+          "name": "花旗環球",
+          "buy": 20,
+          "buy_avg": 28.33,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 20
+        },
+        {
+          "name": "港商野村",
+          "buy": 10,
+          "buy_avg": 28,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 10
+        }
+      ],
+      "top_foreign_sellers": []
     }
   ]
 }

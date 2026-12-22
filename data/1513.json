@@ -1,7 +1,7 @@
 {
   "stockId": "1513",
   "startDate": "2026-04-29",
-  "endDate": "2026-12-21",
+  "endDate": "2026-12-22",
   "prices": [
     {
       "date": "2026-04-29",
@@ -1290,6 +1290,14 @@
       "low": 137.5,
       "close": 140,
       "volume": 1339243
+    },
+    {
+      "date": "2026-12-22",
+      "open": 140,
+      "high": 142.5,
+      "low": 139.5,
+      "close": 140,
+      "volume": 990216
     }
   ],
   "chips": [
@@ -12580,6 +12588,74 @@
           "buy_avg": 0,
           "sell": 1,
           "sell_avg": 140.99,
+          "net": -1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_buy": 417,
+      "foreign_buy_avg": 140.82,
+      "foreign_sell": 102,
+      "foreign_sell_avg": 141.24,
+      "foreign_net": 315,
+      "top_foreign": [
+        {
+          "name": "美商高盛",
+          "buy": 175,
+          "buy_avg": 141.05,
+          "sell": 30,
+          "sell_avg": 141.24,
+          "net": 145
+        },
+        {
+          "name": "摩根大通",
+          "buy": 84,
+          "buy_avg": 140.4,
+          "sell": 11,
+          "sell_avg": 140.25,
+          "net": 73
+        },
+        {
+          "name": "花旗環球",
+          "buy": 53,
+          "buy_avg": 140.88,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 53
+        },
+        {
+          "name": "台灣摩根",
+          "buy": 65,
+          "buy_avg": 140.49,
+          "sell": 35,
+          "sell_avg": 141.61,
+          "net": 30
+        },
+        {
+          "name": "美林",
+          "buy": 19,
+          "buy_avg": 141.21,
+          "sell": 5,
+          "sell_avg": 140.8,
+          "net": 14
+        },
+        {
+          "name": "群益高盛",
+          "buy": 1,
+          "buy_avg": 140,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 1
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "瑞銀",
+          "buy": 20,
+          "buy_avg": 141.13,
+          "sell": 21,
+          "sell_avg": 141.29,
           "net": -1
         }
       ]
