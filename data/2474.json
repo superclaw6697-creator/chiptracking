@@ -1,7 +1,7 @@
 {
   "stockId": "2474",
   "startDate": "2026-04-14",
-  "endDate": "2026-12-22",
+  "endDate": "2026-12-23",
   "prices": [
     {
       "date": "2026-04-14",
@@ -1386,6 +1386,14 @@
       "low": 192,
       "close": 193.5,
       "volume": 1988084
+    },
+    {
+      "date": "2026-12-23",
+      "open": 192.5,
+      "high": 193,
+      "low": 190,
+      "close": 190,
+      "volume": 1372993
     }
   ],
   "chips": [
@@ -14486,6 +14494,82 @@
           "sell": 256,
           "sell_avg": 194.56,
           "net": -181
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "foreign_buy": 469,
+      "foreign_buy_avg": 190.89,
+      "foreign_sell": 544,
+      "foreign_sell_avg": 190.92,
+      "foreign_net": -75,
+      "top_foreign": [
+        {
+          "name": "美林",
+          "buy": 72,
+          "buy_avg": 191.47,
+          "sell": 18,
+          "sell_avg": 191.03,
+          "net": 54
+        },
+        {
+          "name": "台灣摩根",
+          "buy": 133,
+          "buy_avg": 190.68,
+          "sell": 81,
+          "sell_avg": 191.07,
+          "net": 52
+        },
+        {
+          "name": "港麥格理",
+          "buy": 8,
+          "buy_avg": 190.25,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 8
+        },
+        {
+          "name": "花旗環球",
+          "buy": 14,
+          "buy_avg": 191.5,
+          "sell": 8,
+          "sell_avg": 191.69,
+          "net": 6
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "摩根大通",
+          "buy": 108,
+          "buy_avg": 190.85,
+          "sell": 203,
+          "sell_avg": 190.6,
+          "net": -95
+        },
+        {
+          "name": "美商高盛",
+          "buy": 41,
+          "buy_avg": 191.06,
+          "sell": 104,
+          "sell_avg": 191.27,
+          "net": -63
+        },
+        {
+          "name": "港商野村",
+          "buy": 0,
+          "buy_avg": 0,
+          "sell": 30,
+          "sell_avg": 190.67,
+          "net": -30
+        },
+        {
+          "name": "瑞銀",
+          "buy": 93,
+          "buy_avg": 190.67,
+          "sell": 100,
+          "sell_avg": 191.08,
+          "net": -7
         }
       ]
     }
