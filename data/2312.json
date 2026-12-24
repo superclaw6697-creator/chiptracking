@@ -1,7 +1,7 @@
 {
   "stockId": "2312",
   "startDate": "2026-04-01",
-  "endDate": "2026-12-23",
+  "endDate": "2026-12-24",
   "prices": [
     {
       "date": "2026-04-01",
@@ -1450,6 +1450,14 @@
       "low": 24.05,
       "close": 24.2,
       "volume": 6547188
+    },
+    {
+      "date": "2026-12-24",
+      "open": 24.7,
+      "high": 24.9,
+      "low": 23.95,
+      "close": 24.6,
+      "volume": 9636160
     }
   ],
   "chips": [
@@ -14795,6 +14803,74 @@
           "sell": 93,
           "sell_avg": 24.72,
           "net": -26
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "foreign_buy": 915,
+      "foreign_buy_avg": 24.43,
+      "foreign_sell": 3233,
+      "foreign_sell_avg": 24.4,
+      "foreign_net": -2318,
+      "top_foreign": [
+        {
+          "name": "摩根大通",
+          "buy": 195,
+          "buy_avg": 24.38,
+          "sell": 71,
+          "sell_avg": 24.38,
+          "net": 124
+        },
+        {
+          "name": "群益高盛",
+          "buy": 8,
+          "buy_avg": 24.55,
+          "sell": 3,
+          "sell_avg": 24.57,
+          "net": 5
+        },
+        {
+          "name": "花旗環球",
+          "buy": 3,
+          "buy_avg": 24.15,
+          "sell": 2,
+          "sell_avg": 24.7,
+          "net": 1
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "台灣摩根",
+          "buy": 196,
+          "buy_avg": 24.36,
+          "sell": 1264,
+          "sell_avg": 24.42,
+          "net": -1068
+        },
+        {
+          "name": "美商高盛",
+          "buy": 432,
+          "buy_avg": 24.48,
+          "sell": 1487,
+          "sell_avg": 24.39,
+          "net": -1055
+        },
+        {
+          "name": "美林",
+          "buy": 3,
+          "buy_avg": 24.42,
+          "sell": 210,
+          "sell_avg": 24.39,
+          "net": -207
+        },
+        {
+          "name": "瑞銀",
+          "buy": 28,
+          "buy_avg": 24.44,
+          "sell": 146,
+          "sell_avg": 24.41,
+          "net": -118
         }
       ]
     }
