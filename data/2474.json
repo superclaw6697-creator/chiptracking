@@ -1,7 +1,7 @@
 {
   "stockId": "2474",
   "startDate": "2026-04-14",
-  "endDate": "2026-12-24",
+  "endDate": "2026-12-28",
   "prices": [
     {
       "date": "2026-04-14",
@@ -1402,6 +1402,14 @@
       "low": 197,
       "close": 200.5,
       "volume": 5126222
+    },
+    {
+      "date": "2026-12-28",
+      "open": 200.5,
+      "high": 201.5,
+      "low": 197.5,
+      "close": 200.5,
+      "volume": 3711003
     }
   ],
   "chips": [
@@ -14653,6 +14661,82 @@
           "buy_avg": 196.5,
           "sell": 2,
           "sell_avg": 200.77,
+          "net": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "foreign_buy": 1291,
+      "foreign_buy_avg": 199.51,
+      "foreign_sell": 751,
+      "foreign_sell_avg": 199.57,
+      "foreign_net": 541,
+      "top_foreign": [
+        {
+          "name": "台灣摩根",
+          "buy": 631,
+          "buy_avg": 199.52,
+          "sell": 358,
+          "sell_avg": 199.5,
+          "net": 273
+        },
+        {
+          "name": "港商野村",
+          "buy": 162,
+          "buy_avg": 199.55,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 162
+        },
+        {
+          "name": "美商高盛",
+          "buy": 150,
+          "buy_avg": 199.37,
+          "sell": 109,
+          "sell_avg": 199.6,
+          "net": 41
+        },
+        {
+          "name": "花旗環球",
+          "buy": 100,
+          "buy_avg": 200.36,
+          "sell": 61,
+          "sell_avg": 200.11,
+          "net": 39
+        },
+        {
+          "name": "美林",
+          "buy": 67,
+          "buy_avg": 199.2,
+          "sell": 31,
+          "sell_avg": 199.73,
+          "net": 36
+        },
+        {
+          "name": "瑞銀",
+          "buy": 68,
+          "buy_avg": 198.4,
+          "sell": 65,
+          "sell_avg": 198.97,
+          "net": 3
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "摩根大通",
+          "buy": 113,
+          "buy_avg": 199.72,
+          "sell": 125,
+          "sell_avg": 199.73,
+          "net": -12
+        },
+        {
+          "name": "港麥格理",
+          "buy": 0,
+          "buy_avg": 0,
+          "sell": 2,
+          "sell_avg": 200.5,
           "net": -2
         }
       ]
