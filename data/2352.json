@@ -1,7 +1,7 @@
 {
   "stockId": "2352",
   "startDate": "2026-05-21",
-  "endDate": "2026-12-28",
+  "endDate": "2026-12-29",
   "prices": [
     {
       "date": "2026-05-21",
@@ -1202,6 +1202,14 @@
       "low": 26.55,
       "close": 27.25,
       "volume": 6918572
+    },
+    {
+      "date": "2026-12-29",
+      "open": 27.35,
+      "high": 27.5,
+      "low": 26.8,
+      "close": 27.5,
+      "volume": 7254501
     }
   ],
   "chips": [
@@ -11976,6 +11984,82 @@
         }
       ],
       "top_foreign_sellers": []
+    },
+    {
+      "date": "2026-12-29",
+      "foreign_buy": 3711,
+      "foreign_buy_avg": 27.17,
+      "foreign_sell": 1203,
+      "foreign_sell_avg": 27.14,
+      "foreign_net": 2509,
+      "top_foreign": [
+        {
+          "name": "美商高盛",
+          "buy": 1391,
+          "buy_avg": 27.16,
+          "sell": 198,
+          "sell_avg": 27.15,
+          "net": 1193
+        },
+        {
+          "name": "台灣摩根",
+          "buy": 901,
+          "buy_avg": 27.19,
+          "sell": 284,
+          "sell_avg": 27.11,
+          "net": 617
+        },
+        {
+          "name": "摩根大通",
+          "buy": 560,
+          "buy_avg": 27.13,
+          "sell": 61,
+          "sell_avg": 26.99,
+          "net": 499
+        },
+        {
+          "name": "美林",
+          "buy": 506,
+          "buy_avg": 27.23,
+          "sell": 123,
+          "sell_avg": 27.37,
+          "net": 383
+        },
+        {
+          "name": "港商野村",
+          "buy": 125,
+          "buy_avg": 27.17,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 125
+        },
+        {
+          "name": "港麥格理",
+          "buy": 2,
+          "buy_avg": 27.15,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 2
+        },
+        {
+          "name": "花旗環球",
+          "buy": 2,
+          "buy_avg": 27.02,
+          "sell": 0,
+          "sell_avg": 0,
+          "net": 2
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "瑞銀",
+          "buy": 214,
+          "buy_avg": 27.13,
+          "sell": 527,
+          "sell_avg": 27.12,
+          "net": -313
+        }
+      ]
     }
   ]
 }

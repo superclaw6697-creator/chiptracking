@@ -1,7 +1,7 @@
 {
   "stockId": "2474",
   "startDate": "2026-04-14",
-  "endDate": "2026-12-28",
+  "endDate": "2026-12-29",
   "prices": [
     {
       "date": "2026-04-14",
@@ -1410,6 +1410,14 @@
       "low": 197.5,
       "close": 200.5,
       "volume": 3711003
+    },
+    {
+      "date": "2026-12-29",
+      "open": 200.5,
+      "high": 200.5,
+      "low": 197.5,
+      "close": 200.5,
+      "volume": 4246392
     }
   ],
   "chips": [
@@ -14738,6 +14746,74 @@
           "sell": 2,
           "sell_avg": 200.5,
           "net": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "foreign_buy": 1752,
+      "foreign_buy_avg": 199.22,
+      "foreign_sell": 381,
+      "foreign_sell_avg": 199.72,
+      "foreign_net": 1371,
+      "top_foreign": [
+        {
+          "name": "美商高盛",
+          "buy": 537,
+          "buy_avg": 198.89,
+          "sell": 46,
+          "sell_avg": 199.68,
+          "net": 491
+        },
+        {
+          "name": "摩根大通",
+          "buy": 523,
+          "buy_avg": 199.82,
+          "sell": 43,
+          "sell_avg": 199.78,
+          "net": 480
+        },
+        {
+          "name": "台灣摩根",
+          "buy": 467,
+          "buy_avg": 199.14,
+          "sell": 36,
+          "sell_avg": 199.82,
+          "net": 431
+        },
+        {
+          "name": "美林",
+          "buy": 119,
+          "buy_avg": 198.95,
+          "sell": 74,
+          "sell_avg": 199.83,
+          "net": 45
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "花旗環球",
+          "buy": 8,
+          "buy_avg": 198.81,
+          "sell": 67,
+          "sell_avg": 200.5,
+          "net": -59
+        },
+        {
+          "name": "瑞銀",
+          "buy": 34,
+          "buy_avg": 198.84,
+          "sell": 47,
+          "sell_avg": 199.07,
+          "net": -13
+        },
+        {
+          "name": "港麥格理",
+          "buy": 2,
+          "buy_avg": 198.5,
+          "sell": 6,
+          "sell_avg": 200.5,
+          "net": -4
         }
       ]
     }
