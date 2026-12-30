@@ -1,7 +1,7 @@
 {
   "stockId": "6770",
   "startDate": "2026-04-14",
-  "endDate": "2026-12-29",
+  "endDate": "2026-12-30",
   "prices": [
     {
       "date": "2026-04-14",
@@ -1418,6 +1418,14 @@
       "low": 46.35,
       "close": 47.9,
       "volume": 43064870
+    },
+    {
+      "date": "2026-12-30",
+      "open": 47.2,
+      "high": 47.9,
+      "low": 46.75,
+      "close": 47.9,
+      "volume": 21879361
     }
   ],
   "chips": [
@@ -15861,6 +15869,74 @@
           "sell": 167,
           "sell_avg": 46.61,
           "net": -132
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "foreign_buy": 3389,
+      "foreign_buy_avg": 47.45,
+      "foreign_sell": 2346,
+      "foreign_sell_avg": 47.41,
+      "foreign_net": 1043,
+      "top_foreign": [
+        {
+          "name": "美商高盛",
+          "buy": 1294,
+          "buy_avg": 47.51,
+          "sell": 578,
+          "sell_avg": 47.43,
+          "net": 716
+        },
+        {
+          "name": "台灣摩根",
+          "buy": 913,
+          "buy_avg": 47.31,
+          "sell": 255,
+          "sell_avg": 47.53,
+          "net": 658
+        },
+        {
+          "name": "摩根大通",
+          "buy": 510,
+          "buy_avg": 47.72,
+          "sell": 415,
+          "sell_avg": 47.43,
+          "net": 95
+        },
+        {
+          "name": "美林",
+          "buy": 424,
+          "buy_avg": 47.4,
+          "sell": 345,
+          "sell_avg": 47.35,
+          "net": 79
+        }
+      ],
+      "top_foreign_sellers": [
+        {
+          "name": "花旗環球",
+          "buy": 0,
+          "buy_avg": 0,
+          "sell": 408,
+          "sell_avg": 47.42,
+          "net": -408
+        },
+        {
+          "name": "瑞銀",
+          "buy": 228,
+          "buy_avg": 47.18,
+          "sell": 323,
+          "sell_avg": 47.32,
+          "net": -95
+        },
+        {
+          "name": "群益高盛",
+          "buy": 20,
+          "buy_avg": 47.51,
+          "sell": 22,
+          "sell_avg": 47.49,
+          "net": -2
         }
       ]
     }
